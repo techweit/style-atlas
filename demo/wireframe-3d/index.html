@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mesh Inspector</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="wireframe-3d" data-family="digital">
+    <main class="mock">
+      <header data-atlas-nav class="scene-mast row">
+        <h1>Mesh Inspector</h1>
+        <span class="small">GEOMETRY VIEWER</span>
+      </header>
+      <section class="viewport">
+        <svg
+          id="model"
+          viewBox="0 0 420 245"
+          role="img"
+          aria-label="立体モデルのワイヤーフレーム"
+        ></svg
+        ><span id="vertices"></span>
+      </section>
+      <div class="row">
+        <label
+          >モデル
+          <select id="shape">
+            <option>トーラス</option>
+            <option>立方体</option>
+            <option>球体</option>
+          </select></label
+        ><label class="range"
+          >横回転
+          <input
+            type="range"
+            aria-label="横回転"
+            id="rotate"
+            min="0"
+            max="360"
+            step="1"
+            value="26" /></label
+        ><label class="range"
+          >傾き
+          <input type="range" aria-label="傾き" id="tilt" min="0" max="90" step="1" value="28"
+        /></label>
+      </div>
+      <section class="presets" data-for="#rotate,#tilt">
+        <strong>VIEW</strong>
+        <div>
+          <button type="button" data-set="0,0">正面</button
+          ><button type="button" data-set="0,90">上面</button
+          ><button type="button" data-set="45,35">等角</button
+          ><button type="button" data-set="180,0">背面</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

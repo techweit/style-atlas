@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PAPER TERRAIN｜切り絵の地層</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="paper-cut" data-family="surface">
+    <main class="mock">
+      <div class="mx paper-cut">
+        <header data-atlas-nav class="scene-mast">
+          <b>PAPER TERRAIN</b><small>立体絵本の制作室</small>
+        </header>
+        <figure>
+          <svg viewBox="0 0 600 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="462" cy="63" r="31" fill="#ffe8b0" />
+            <path class="layer" d="M0 73Q88 22 190 70T390 62T600 68V220H0Z" fill="#ee9c80" />
+            <path class="layer" d="M0 118Q107 43 203 113T407 102T600 94V220H0Z" fill="#d97871" />
+            <path class="layer" d="M0 165Q101 88 222 153T431 153T600 129V220H0Z" fill="#a65469" />
+            <path class="layer" d="M0 208Q84 146 205 196T444 189T600 178V220H0Z" fill="#634155" />
+          </svg>
+          <figcaption>
+            <h1>峡谷の地層</h1>
+            <p>紙を一枚ずつ取り外し、前景から奥へ眺めます。</p>
+          </figcaption>
+        </figure>
+        <div class="shelf">
+          <label>表示する紙 <input type="range" value="4" min="1" max="4" /></label>
+          <output>4 枚</output>
+        </div>
+        <details class="fold">
+          <summary>制作ノート　／　峡谷の奥行き</summary>
+          <p>
+            最奥の空から、遠い尾根、中景の崖、手前の谷へ。紙の間に 4 mm
+            の台紙を挟み、左上からライトを当てて影の幅をそろえた。原画は 210 × 297 mm。
+          </p>
+        </details>
+      </div>
+    </main>
+  </body>
+</html>

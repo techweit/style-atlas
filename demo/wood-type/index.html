@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Showtime｜巡業劇場の時刻表</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="wood-type" data-family="print">
+    <main class="mock">
+      <div class="shell">
+        <header data-atlas-nav class="scene-mast mast">
+          <b>TRAVELLING THEATRE</b><span>WEEKEND SHOWBILL</span>
+        </header>
+        <div class="show">
+          <small>★ THE GRAND TRAVELLING THEATRE ★</small>
+          <h1>SHOW<br />TIME</h1>
+          <b>土曜と日曜の小劇場</b>
+        </div>
+        <h2>演目の時間割</h2>
+        <details>
+          <summary>土曜 昼席 ／ 手回しの町</summary>
+          <p>開場 13:30、開演 14:00。壊れたオルガンの周りに町の仲間が集まる人形劇。上演45分。</p>
+        </details>
+        <details>
+          <summary>土曜 夜席 ／ 星売り</summary>
+          <p>開場 17:00、開演 17:30。移動商人の鞄に星が降る。影絵と音楽の二幕。上演60分。</p>
+        </details>
+        <details>
+          <summary>日曜 昼席 ／ 紙の動物園</summary>
+          <p>開場 12:30、開演 13:00。切り紙から動物が生まれる小さな舞台。上演40分。</p>
+        </details>
+        <div class="estimate" data-base="1800">
+          <label
+            >自由席・前売券
+            <select class="quantity">
+              <option value="1">大人 1 枚</option>
+              <option value="2">大人 2 枚</option>
+              <option value="1.5">親子 1 組</option>
+            </select></label
+          ><output aria-live="polite"></output
+          ><small
+            >子ども料金は小学生まで。旧公会堂・西口の赤いテントで、開場30分前から入場券をお渡しします。</small
+          >
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

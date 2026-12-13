@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Field Notes｜観察ノート</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="material" data-family="surface">
+    <main class="mock">
+      <div class="mx material">
+        <header data-atlas-nav class="scene-mast">
+          <b>▤ Field Notes</b><small>観察ノート</small>
+        </header>
+        <article class="log">
+          <h1>フィールド記録</h1>
+          <ul>
+            <li>
+              <b>朝の遊歩道</b>
+              <p>
+                07:32　浅瀬でシラサギを一羽確認。足先で水草を揺らし、小魚が出てくるのを待っていた。
+              </p>
+            </li>
+            <li>
+              <b>並木の調査</b>
+              <p>09:15　イチョウの葉先が色づき始めた。北側の三本だけがまだ青い。</p>
+            </li>
+            <li>
+              <b>雨上がりの木道</b>
+              <p>11:40　橋脚の陰にカワセミの青い羽。次回は対岸から双眼鏡で確かめる。</p>
+            </li>
+          </ul>
+          <button class="fab" aria-label="観察記録を追加">＋</button>
+        </article>
+        <dialog>
+          <form>
+            <h2>記録を追加</h2>
+            <label>見出し<input required maxlength="40" /></label
+            ><label>観察メモ<textarea rows="3" required maxlength="240"></textarea></label
+            ><button type="button" class="cancel">キャンセル</button> <button>記録</button>
+          </form>
+        </dialog>
+      </div>
+    </main>
+  </body>
+</html>

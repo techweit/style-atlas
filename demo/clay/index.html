@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Softies｜ねんど研究室</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="clay" data-family="surface">
+    <main class="mock">
+      <div class="mx clay">
+        <header data-atlas-nav class="scene-mast">
+          <b>Softies Lab</b><small>ねんど研究室</small>
+        </header>
+        <h1>まるめて、ならべる。</h1>
+        <p>お皿にねんど玉を加えて、好きな組み合わせを作ろう。</p>
+        <div class="dish" aria-label="ねんどのお皿"></div>
+        <div class="colors">
+          <button data-c="0">ももを追加</button><button data-c="1">みかんを追加</button
+          ><button data-c="2">ミントを追加</button><button class="undo">ひとつ戻す</button>
+        </div>
+        <output class="small"></output
+        ><label class="size-control"
+          >玉の大きさ　<input type="range" min="65" max="100" value="90" /><span>90%</span></label
+        >
+      </div>
+    </main>
+  </body>
+</html>

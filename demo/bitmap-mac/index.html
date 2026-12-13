@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bitmap Studio</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="bitmap-mac" data-family="digital">
+    <main class="mock">
+      <header data-atlas-nav class="scene-mast station-head">
+        <b>◆　Desk Studio</b><span>PAINT　/　1 BIT</span>
+        <h1 class="scene-heading">Bitmap Studio</h1>
+      </header>
+      <div class="macwin">
+        <header><b>Bitmap Studio</b></header>
+        <div class="tools">
+          <button id="reverse">白黒反転</button
+          ><label
+            >ツール
+            <select id="tool">
+              <option>ペン</option>
+              <option>消しゴム</option>
+            </select></label
+          ><button id="empty">すべて消去</button>
+        </div>
+        <div id="bitmap" role="group" aria-label="12列8行のピクセルエディター"></div>
+        <footer><span>12 × 8 px　/　1 bit</span><output id="black"></output></footer>
+      </div>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,220 @@
+:root {
+  --paper: #f6f4e9;
+  --ink: #101010;
+  --accent: #242424;
+  --panel: #ffffff;
+  --line: #222222;
+  --radius: 1px;
+  --font: ui-monospace, Menlo, Consolas, monospace;
+}
+body[data-scene='bitmap-mac'] .mock {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: center;
+}
+
+.mock {
+  box-sizing: border-box;
+  position: relative;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1rem/1.5 var(--font);
+  min-width: 0;
+  padding: clamp(16px, 4vw, 52px);
+  isolation: isolate;
+}
+.mock * {
+  box-sizing: border-box;
+}
+.mock h1,
+.mock h2,
+.mock h3,
+.mock p,
+.mock figure {
+  margin: 0;
+}
+.mock h1 {
+  font-size: clamp(1.7rem, 5vw, 3.7rem);
+  line-height: 1.03;
+  letter-spacing: -0.045em;
+}
+.mock h2 {
+  font-size: clamp(1.28rem, 3.1vw, 2.1rem);
+  line-height: 1.16;
+}
+.mock button,
+.mock input,
+.mock select,
+.mock textarea {
+  font: inherit;
+  color: inherit;
+  max-width: 100%;
+}
+.mock button {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 0.5em 0.85em;
+  cursor: pointer;
+}
+.mock button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.mock :focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
+}
+.mock .row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+.mock .small {
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+}
+.mock svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.mock .range {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+.mock input[type='range'] {
+  accent-color: var(--accent);
+  min-width: 75px;
+}
+.mock .reading {
+  font-variant-numeric: tabular-nums;
+}
+.mock output {
+  overflow-wrap: anywhere;
+}
+.mock button[aria-pressed='true'] {
+  font-weight: bold;
+}
+.mock pre {
+  max-width: 100%;
+  overflow: auto;
+  margin: 0;
+}
+.mock .row > * {
+  min-width: 0;
+}
+@media (max-width: 520px) {
+  .mock {
+    padding: 16px;
+  }
+  .mock button {
+    padding: 0.45em 0.65em;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mock * {
+    animation-duration: 0s !important;
+    transition-duration: 0s !important;
+  }
+}
+.mock {
+  background: repeating-conic-gradient(#777 0 25%, #fff 0 50%) 0/4px 4px;
+  color: black;
+}
+.mock .macwin {
+  background: #f8f8f0;
+  margin: auto;
+  max-width: 475px;
+  border: 2px solid #111;
+  box-shadow: 5px 5px #111;
+}
+.mock .macwin header {
+  text-align: center;
+  background: repeating-linear-gradient(0deg, #111 0 1px, white 1px 3px);
+  border-bottom: 2px solid #111;
+}
+.mock .macwin header b {
+  background: #f8f8f0;
+  padding: 0 15px;
+}
+.mock .macwin .tools,
+.mock .macwin footer {
+  padding: 8px 12px;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.mock .macwin button,
+.mock .macwin select {
+  background: white;
+  color: #111;
+  border: 1px solid #111;
+}
+.mock .macwin #bitmap {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  margin: 3px 12px;
+  border: 1px solid black;
+}
+.mock .macwin #bitmap button {
+  all: unset;
+  cursor: crosshair;
+  aspect-ratio: 1;
+  background: #fff;
+  border: 1px dotted #bfbfbf;
+}
+.mock .macwin #bitmap button[aria-pressed='true'] {
+  background: #111;
+}
+.mock .macwin #bitmap button:focus-visible {
+  outline: 2px dashed #666;
+  outline-offset: -3px;
+}
+
+/* 部品見本 */
+.demo {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+}
+.demo .panel {
+  border: 2px solid #111;
+  box-shadow: 4px 4px #111;
+}
+.demo h2 {
+  border-bottom: 3px double #111;
+}
+.demo button {
+  border: 2px solid #111;
+  border-radius: 5px;
+  box-shadow: 1px 2px #111;
+}
+.demo details {
+  border-bottom: 1px dotted #111;
+}
+
+/* 入力・操作部品 */
+:root {
+  --knob: 0;
+  --thumb-width: 14px;
+  --rail: 8px;
+  --check-shape: 0;
+  --signal: var(--ink);
+  --edge: 2px solid var(--ink);
+  --grip: var(--panel);
+  --grip-shadow: 3px 3px var(--ink);
+  --modal-border: 3px solid var(--ink);
+  --modal-shadow: 6px 6px var(--ink);
+  --tool-border: 1px solid currentColor;
+}
+main.mock .station-head {
+  background: white;
+  padding: 6px 14px;
+  border: 2px solid;
+}

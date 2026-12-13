@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Display Properties</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="desktop-95" data-family="digital">
+    <main class="mock">
+      <header data-atlas-nav class="scene-mast station-head">
+        <b>▣　アクセサリ</b><span>個人設定</span>
+        <h1 class="scene-heading">Display Properties</h1>
+      </header>
+      <div class="desk">
+        <div class="sys">
+          <header><b>▣　画面のプロパティ</b></header>
+          <div class="tabs">
+            <button type="button" data-choice="0">背景</button
+            ><button type="button" data-choice="1">配色</button>
+          </div>
+          <section id="bgTab">
+            <label
+              >壁紙
+              <select id="wall">
+                <option>単色</option>
+                <option>格子</option>
+                <option>ストライプ</option>
+              </select></label
+            >
+          </section>
+          <section id="colorTab" hidden>
+            <label>デスクトップの色 <input type="color" id="tint" value="#14837f" /></label>
+            <div class="swatches">
+              <button
+                type="button"
+                aria-label="青緑"
+                data-tint="#14837f"
+                style="background: #14837f"
+              ></button
+              ><button
+                type="button"
+                aria-label="紺"
+                data-tint="#182773"
+                style="background: #182773"
+              ></button
+              ><button
+                type="button"
+                aria-label="紫"
+                data-tint="#85416b"
+                style="background: #85416b"
+              ></button
+              ><button
+                type="button"
+                aria-label="灰"
+                data-tint="#5c5b55"
+                style="background: #5c5b55"
+              ></button
+              ><button
+                type="button"
+                aria-label="墨"
+                data-tint="#292929"
+                style="background: #292929"
+              ></button>
+            </div>
+          </section>
+          <div class="monitor"><div id="preview"></div></div>
+          <div class="row">
+            <button id="apply">適用</button><button id="defaults">標準に戻す</button>
+          </div>
+        </div>
+        <footer><b>▣ Start</b><span id="applied" role="status">Display settings</span></footer>
+      </div>
+    </main>
+  </body>
+</html>

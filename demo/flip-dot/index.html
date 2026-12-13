@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bayline Departure Board</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="flip-dot" data-family="digital">
+    <main class="mock">
+      <header data-atlas-nav class="scene-mast boardtop">
+        <h1>DEPARTURES</h1>
+        <output id="clock"></output>
+      </header>
+      <div class="boardlist" id="depart"></div>
+      <div class="row">
+        <button id="next">次の発車まで進める</button><button id="schedule">始発時刻に戻す</button
+        ><output role="status" id="depMsg"></output>
+      </div>
+      <details class="fold">
+        <summary>のりば案内　／　中央バスターミナル</summary>
+        <p>
+          北埠頭行きはフェリー乗り場前に停車します。空港行きは途中無停車、所要約 35
+          分。大きな荷物は乗車前に係員へお預けください。
+        </p>
+      </details>
+    </main>
+  </body>
+</html>

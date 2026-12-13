@@ -1,0 +1,174 @@
+:root {
+  --paper: #f3e7d6;
+  --ink: #46352d;
+  --accent: #ad503d;
+  --panel: #fff6e5;
+  --line: #bd8c6c;
+  --radius: 0;
+  --font: Georgia, serif;
+}
+
+.mx {
+  position: relative;
+  isolation: isolate;
+  line-height: 1.55;
+  overflow: hidden;
+  font-family: var(--font), sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+.mx * {
+  box-sizing: border-box;
+}
+.mx :is(h1, h2, h3, p, ul, ol, figure, dl, dd) {
+  margin: 0;
+}
+.mx h1,
+.mx h2 {
+  line-height: 1.14;
+}
+.mx h1 {
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  letter-spacing: -0.05em;
+}
+.mx h2 {
+  font-size: clamp(1.15rem, 2.4vw, 1.8rem);
+}
+.mx button,
+.mx input,
+.mx select {
+  font: inherit;
+  color: inherit;
+}
+.mx button,
+.mx select {
+  cursor: pointer;
+}
+.mx button {
+  padding: 0.5em 0.85em;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: var(--radius, 4px);
+}
+.mx :is(button, input, summary, select):focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+.mx svg {
+  display: block;
+  max-width: 100%;
+}
+.mx img {
+  max-width: 100%;
+}
+.mx .small {
+  font-size: 0.8em;
+}
+.mx .kicker {
+  font:
+    700 0.75em/1.4 ui-monospace,
+    monospace;
+  letter-spacing: 0.1em;
+}
+.mx [hidden] {
+  display: none !important;
+}
+.mx > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.mx button:disabled {
+  opacity: 0.5;
+}
+.mx.origami {
+  background: #f5ead9;
+  color: #533b30;
+  padding: clamp(18px, 4vw, 48px);
+  font-family: Georgia, serif;
+  & header {
+    border-bottom: 1px solid #c49c7f;
+    padding-bottom: 12px;
+  }
+  .lesson {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    align-items: center;
+    gap: 25px;
+    padding: 35px 0;
+  }
+  .lesson figure {
+    background: linear-gradient(225deg, #ddb58e 0 22px, #fff7e7 23px);
+    padding: 20px;
+    box-shadow: 4px 5px 0 #ebd5b8;
+  }
+  .lesson svg {
+    width: min(100%, 350px);
+    margin: auto;
+  }
+  .lesson h1 {
+    font-size: clamp(1.9rem, 4vw, 3rem);
+    margin: 7px 0 14px;
+  }
+  .lesson article div {
+    margin-top: 20px;
+  }
+  .lesson button {
+    border: 0;
+    color: white;
+    border-radius: 0;
+    background: linear-gradient(225deg, #874336 0 7px, #ac6149 8px);
+  }
+  @media (max-width: 600px) {
+    .lesson {
+      grid-template-columns: 1fr;
+      padding: 18px 0;
+    }
+    .lesson svg {
+      max-width: 210px;
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mx * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+.mock .fold {
+  margin: 24px auto 0;
+  max-width: 100%;
+  font-size: 0.96rem;
+  line-height: 1.8;
+}
+.mock .fold > summary {
+  font-weight: 600;
+}
+.mock .fold p {
+  max-width: 55em;
+}
+
+/* 部品見本 */
+.demo {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+}
+.demo .panel,
+.demo dialog {
+  background: linear-gradient(225deg, #dfae84 0 16px, #fff6e5 17px);
+  border: 0;
+  border-bottom: 3px solid #c78e6d;
+}
+.demo button {
+  background: linear-gradient(225deg, #783e36 0 8px, #ad503d 9px);
+  color: white;
+  border: 0;
+  border-radius: 0;
+  clip-path: polygon(0 0, calc(100% - 6px) 0, 100% 6px, 100% 100%, 0 100%);
+}
+.demo summary {
+  border-left: 5px solid #bc7755;
+  padding-inline-start: 12px;
+}

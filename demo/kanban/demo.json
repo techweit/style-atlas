@@ -1,0 +1,9 @@
+{
+  "name": "Kanban Board",
+  "nameJa": "カンバンボード",
+  "category": "現代UI",
+  "description": "工程ごとに列を分け、仕事を独立したカードにします。色は列の意味を補い、カード内の操作とボード全体の進み具合を分けて読めます。",
+  "tags": ["工程", "列", "タスクカード"],
+  "order": 560,
+  "dynamicControls": ["select"]
+}

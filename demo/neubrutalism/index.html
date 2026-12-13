@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>STICK ’EM!｜ステッカー売場</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="neubrutalism" data-family="surface">
+    <main class="mock">
+      <div class="mx neubrutalism">
+        <header data-atlas-nav class="scene-mast">
+          <b>STICK ’EM!</b><button class="cart" aria-haspopup="dialog">かご 0点</button>
+        </header>
+        <section class="market">
+          <div class="sticker">
+            <svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path
+                d="m69 5 14 34 34-17-11 38 29 11-30 19 13 30-37-13-9 29-19-29-33 11 13-35-29-15 35-13-13-36 34 16Z"
+                fill="currentColor"
+                stroke="#151515"
+                stroke-width="3"
+              />
+              <g fill="#161616">
+                <circle cx="56" cy="67" r="4" />
+                <circle cx="83" cy="67" r="4" />
+              </g>
+              <path
+                class="mouth"
+                d="M55 82q14 16 29-1"
+                fill="none"
+                stroke="#161616"
+                stroke-width="3"
+              />
+            </svg>
+          </div>
+          <article>
+            <span class="kicker">STICKER SHOP</span>
+            <h1>刺さる、<br />ステッカー。</h1>
+            <p>ノートやPCに貼れる、耐水ビニールの一枚。直径 68 mm、マット仕上げ。</p>
+            <form>
+              <label
+                >柄
+                <select>
+                  <option>スマイルバースト</option>
+                  <option>しょんぼりバースト</option>
+                </select></label
+              ><button>かごに入れる　¥350</button>
+            </form>
+            <p class="note small" aria-live="polite"></p>
+          </article>
+        </section>
+        <dialog aria-label="買い物かご">
+          <h2>買い物かご</h2>
+          <ul></ul>
+          <p class="total"></p>
+          <div>
+            <button class="empty">空にする</button> <button class="back">買い物に戻る</button>
+          </div>
+        </dialog>
+      </div>
+    </main>
+  </body>
+</html>

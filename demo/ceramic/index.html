@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Atelier Bleu｜タイル張り見本</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="ceramic" data-family="surface">
+    <main class="mock">
+      <div class="mx ceramic">
+        <header data-atlas-nav class="scene-mast">
+          <b>Atelier Bleu</b><small>釉薬タイル工房</small>
+        </header>
+        <section>
+          <div class="wall" aria-label="タイル張り見本">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
+            ><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
+            ><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
+            ><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
+            ><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+          <article>
+            <small>WALL PATTERN</small>
+            <h1>壁面の張り方</h1>
+            <p>目地を揃えるか、一段ごとにずらすか。釉薬タイルの組み方を比較します。</p>
+            <button data-i="0">通し目地</button> <button data-i="1">馬踏み目地</button
+            ><output></output>
+          </article>
+        </section>
+        <div class="estimate" data-base="5280">
+          <label
+            >必要な箱数
+            <select class="quantity">
+              <option value="1">1 箱</option>
+              <option value="2">2 箱</option>
+              <option value="3">3 箱</option>
+              <option value="4">4 箱</option>
+            </select></label
+          ><output aria-live="polite"></output
+          ><small
+            >1 箱 32 枚入　／　1 枚 150 × 75
+            mm。室内壁用。焼成ロットによって色にわずかな揺らぎがあります。</small
+          >
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

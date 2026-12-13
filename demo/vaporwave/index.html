@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dreamscape Collage</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="vaporwave" data-family="digital">
+    <main class="mock">
+      <header data-atlas-nav class="scene-mast">
+        <span class="small">MEMORY COMPOSITOR</span>
+        <h1>Dreamscape.exe</h1>
+      </header>
+      <div id="scene">
+        <div class="orb"></div>
+        <div class="waves"></div>
+        <div class="word">夢の海岸</div>
+      </div>
+      <form class="row">
+        <label>タイトル <input id="caption" value="夢の海岸" maxlength="12" /></label
+        ><label
+          >時間帯
+          <select id="hour">
+            <option>夕暮れ</option>
+            <option>真昼</option>
+            <option>真夜中</option>
+          </select></label
+        ><label><input type="checkbox" id="lines" checked /> 格子レイヤー</label>
+      </form>
+      <details class="fold">
+        <summary>MEMORY FILE　／　海岸通り、夏の終わり</summary>
+        <p>
+          8月31日。バス停の裏に立つと、商業ビルのガラスに夕陽が二つ映った。水平線の写真に日記の一行を重ねて、旅の最後の一枚にした。
+        </p>
+      </details>
+    </main>
+  </body>
+</html>

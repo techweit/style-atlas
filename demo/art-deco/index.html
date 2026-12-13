@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hôtel Aurum｜ホテルの客室案内</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="art-deco" data-family="print">
+    <main class="mock">
+      <div class="shell">
+        <header data-atlas-nav class="scene-mast mast">
+          <b>HÔTEL AURUM</b><span>GRAND SALON / 客室のご案内</span>
+        </header>
+        <div class="au">
+          <div class="au-fan"></div>
+          <span class="label">MAISON FONDÉE SUR LA RIVE</span>
+          <h1>Hôtel Aurum</h1>
+          <p>水辺の小さなグランドホテル</p>
+        </div>
+        <h2>客室を巡る</h2>
+        <div class="buttons">
+          <button type="button" data-pick="0" aria-pressed="true">サロン</button
+          ><button type="button" data-pick="1" aria-pressed="false">角部屋</button
+          ><button type="button" data-pick="2" aria-pressed="false">スイート</button>
+        </div>
+        <section data-page="0">
+          <div class="well">
+            <span class="folio">25 m² · 1–2名</span>
+            <h2>Salon Vert</h2>
+            <p>緑青の壁とシングルソファ。午後の光が差す中庭側の部屋。</p>
+          </div>
+        </section>
+        <section data-page="1" hidden>
+          <div class="well">
+            <span class="folio">38 m² · 1–2名</span>
+            <h2>Chambre d’Angle</h2>
+            <p>運河を二方向から眺める窓と、真鍮の読書灯。</p>
+          </div>
+        </section>
+        <section data-page="2" hidden>
+          <div class="well">
+            <span class="folio">56 m² · 1–3名</span>
+            <h2>Suite Dorée</h2>
+            <p>独立した小サロンと、街灯を見下ろすバルコニー。</p>
+          </div>
+        </section>
+        <div class="estimate" data-base="28000,39000,64000">
+          <label
+            >ご宿泊数
+            <select class="quantity">
+              <option value="1">1 泊</option>
+              <option value="2">2 泊</option>
+              <option value="3">3 泊</option>
+              <option value="4">4 泊</option>
+            </select></label
+          ><output aria-live="polite"></output
+          ><small
+            >1室2名様・朝食付　／　サービス料・税込　　チェックイン 15:00　チェックアウト
+            11:00</small
+          >
+        </div>
+        <details class="fold">
+          <summary>宿泊プランに含まれるもの</summary>
+          <p>
+            朝食は運河に面した一階のサロンで 7:00 から 10:30
+            まで。ご到着時にはラウンジで季節のウェルカムティーをご用意します。
+          </p>
+        </details>
+      </div>
+    </main>
+  </body>
+</html>

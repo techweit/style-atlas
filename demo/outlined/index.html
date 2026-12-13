@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contour｜線画アイコン見本帳</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="outlined" data-family="surface">
+    <main class="mock">
+      <div class="mx outlined">
+        <header data-atlas-nav class="scene-mast">
+          <b>Contour</b><small>OUTLINE ICONS</small>
+        </header>
+        <h1>線の太さを比べる</h1>
+        <div class="icons">
+          <figure>
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path
+                d="M5 11l7-7 7 7v9H5Z"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <figcaption>Home</figcaption>
+          </figure>
+          <figure>
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path
+                d="M4 6h16v12H4ZM4 7l8 6 8-6"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <figcaption>Mail</figcaption>
+          </figure>
+          <figure>
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path
+                d="M5 5h14v12h-7l-4 3v-3H5Z"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <figcaption>Chat</figcaption>
+          </figure>
+          <figure>
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path
+                d="M12 21s-8-6-8-11a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 5-8 11-8 11Z"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <figcaption>Like</figcaption>
+          </figure>
+        </div>
+        <label>線幅 <input type="range" min="1" max="3" step=".25" value="1.5" /></label>
+        <output>1.5 px</output>
+        <section class="presets" data-for="input[type=range]">
+          <strong>線幅プリセット</strong>
+          <div>
+            <button type="button" data-set="1">Fine　1</button
+            ><button type="button" data-set="1.5">Regular　1.5</button
+            ><button type="button" data-set="2">Medium　2</button
+            ><button type="button" data-set="3">Bold　3</button>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

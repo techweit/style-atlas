@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ledgerline｜業績分析</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="dashboard" data-family="surface">
+    <main class="mock">
+      <div class="mx dashboard">
+        <header data-atlas-nav class="scene-mast">
+          <b>▥ Ledgerline</b
+          ><label
+            >期間
+            <select>
+              <option value="7">7日間</option>
+              <option value="30">30日間</option>
+              <option value="90">90日間</option>
+            </select></label
+          >
+        </header>
+        <div class="head">
+          <p class="kicker">SALES INTELLIGENCE</p>
+          <h1>売上概況</h1>
+        </div>
+        <dl>
+          <div>
+            <dt>売上総額</dt>
+            <dd></dd>
+          </div>
+          <div>
+            <dt>注文件数</dt>
+            <dd></dd>
+          </div>
+          <div>
+            <dt>平均注文額</dt>
+            <dd></dd>
+          </div>
+        </dl>
+        <div class="report">
+          <figure>
+            <figcaption>日別・売上推移 <small>単位：千円</small></figcaption>
+            <svg viewBox="0 0 560 195" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M45 25h500M45 85h500M45 145h500" fill="none" stroke="#d2ddd4" />
+              <g fill="#425849" font-size="12">
+                <text class="max" x="1" y="29"></text>
+                <text class="mid" x="1" y="90"></text>
+                <text x="20" y="150">0</text>
+                <text class="start" x="44" y="174"></text>
+                <text x="512" y="174">本日</text>
+              </g>
+              <polygon fill="#cbe4d2" />
+              <polyline fill="none" stroke="#397d56" stroke-width="3.5" />
+            </svg>
+          </figure>
+          <section class="channels">
+            <h2>チャネル別売上</h2>
+            <div><span>オンライン</span><b></b><meter min="0" max="100"></meter></div>
+            <div><span>直営店</span><b></b><meter min="0" max="100"></meter></div>
+            <div><span>卸売</span><b></b><meter min="0" max="100"></meter></div>
+          </section>
+        </div>
+        <details class="fold">
+          <summary>売上の内訳</summary>
+          <table>
+            <thead>
+              <tr>
+                <th>チャネル</th>
+                <th>売上額</th>
+                <th>構成比</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>オンライン</th>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <th>直営店</th>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <th>卸売</th>
+                <td></td>
+                <td></td>
+              </tr>
+            </tbody>
+          </table>
+        </details>
+      </div>
+    </main>
+  </body>
+</html>

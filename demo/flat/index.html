@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shape Lab｜かたちのクイズ</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="flat" data-family="surface">
+    <main class="mock">
+      <div class="mx flat">
+        <header data-atlas-nav class="scene-mast">
+          <b>Shape Lab</b><small>かたちのクイズ</small>
+        </header>
+        <section>
+          <div class="shape"></div>
+          <h1>この形はどれ？</h1>
+          <p class="score" aria-live="polite">正解 0 / 3</p>
+          <div class="options">
+            <button data-i="0">まる</button><button data-i="1">さんかく</button
+            ><button data-i="2">しかく</button>
+          </div>
+          <p class="reply" aria-live="polite"></p>
+          <button class="next" hidden>次の問題</button>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

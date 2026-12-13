@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pageplan｜構成の下書き</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="wireframe" data-family="surface">
+    <main class="mock">
+      <div class="mx wireframe">
+        <header data-atlas-nav class="scene-mast">
+          <b>Pageplan</b><small>画面構成の下書き</small>
+        </header>
+        <div class="editor">
+          <aside>
+            <h1>レイアウト</h1>
+            <fieldset>
+              <legend>見出しの配置</legend>
+              <label><input type="radio" name="mx-layout" value="row" checked /> 横並び</label
+              ><label><input type="radio" name="mx-layout" value="stack" /> 縦積み</label>
+            </fieldset>
+            <label><input type="checkbox" checked /> 補助欄を表示</label>
+          </aside>
+          <div class="draft">
+            <div class="bar">PAGE / PREVIEW</div>
+            <div class="wire">
+              <div class="picture">画像</div>
+              <div class="copy"><b>見出し</b><i></i><i></i><i></i><span>操作ボタン</span></div>
+            </div>
+            <div class="sub">補助情報</div>
+          </div>
+        </div>
+        <details class="fold">
+          <summary>設計メモ　／　商品詳細ページ</summary>
+          <p>
+            画像と商品名の読み順を比較するための初稿。補助欄には在庫と配送日数を配置する。モバイルの縦積みでは、画像の直後に購入操作を置く。
+          </p>
+        </details>
+      </div>
+    </main>
+  </body>
+</html>

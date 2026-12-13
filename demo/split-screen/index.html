@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Counterpart｜明かりの比較室</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="split-screen" data-family="surface">
+    <main class="mock">
+      <div class="mx split-screen">
+        <header data-atlas-nav class="scene-mast">
+          <b>Counterpart</b><small>Lighting studies</small>
+        </header>
+        <div class="pair">
+          <article class="half h0">
+            <span class="kicker">DAWN</span>
+            <h1>朝の光</h1>
+            <div class="light"><i></i></div>
+            <p>窓辺に広がる淡い拡散光。<br />05:42　/　4,800 K　/　320 lx</p>
+            <button data-pick="0">こちらを選ぶ</button>
+          </article>
+          <article class="half h1">
+            <span class="kicker">DUSK</span>
+            <h1>夕の光</h1>
+            <div class="light"><i></i></div>
+            <p>壁に長い影を落とす斜光。<br />17:18　/　2,900 K　/　140 lx</p>
+            <button data-pick="1">こちらを選ぶ</button>
+          </article>
+        </div>
+        <footer><output aria-live="polite">展示用の照明を選んでください。</output></footer>
+      </div>
+    </main>
+  </body>
+</html>

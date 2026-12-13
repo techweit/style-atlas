@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Move Type｜モーション文字のリハーサル</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="kinetic-type" data-family="print">
+    <main class="mock">
+      <div class="shell">
+        <header data-atlas-nav class="scene-mast mast">
+          <b>MOVE TYPE STUDIO</b><span>MOTION REHEARSAL / LETTERS</span>
+          <h1 class="scene-heading">Move Type</h1>
+        </header>
+        <div class="motion"><b>MOVE</b></div>
+        <div class="spread">
+          <div>
+            <h2>タイトルの動きを試す</h2>
+            <p>四文字を一往復だけ再生。文字間隔と傾きの変化を確認できます。</p>
+          </div>
+          <div>
+            <label
+              >再生の速さ
+              <select>
+                <option value="1600">ゆっくり</option>
+                <option value="900">標準</option>
+                <option value="500">すばやく</option>
+              </select></label
+            >
+            <div class="buttons"><button type="button">再生する</button></div>
+            <output aria-live="polite">待機中</output>
+          </div>
+        </div>
+        <details class="fold">
+          <summary>上映キュー 03　／　オープニング</summary>
+          <p>
+            四文字が右に傾く瞬間にベースが入り、正体に戻ると同時に本編へ切り替わる。横長スクリーン用には余白を広く取った標準テイクを採用。
+          </p>
+        </details>
+      </div>
+    </main>
+  </body>
+</html>

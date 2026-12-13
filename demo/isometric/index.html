@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Stackyard｜積層模型</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="isometric" data-family="surface">
+    <main class="mock">
+      <div class="mx isometric">
+        <header data-atlas-nav class="scene-mast">
+          <b>Stackyard</b><small>等角投影の模型室</small>
+        </header>
+        <section class="yard">
+          <svg viewBox="0 0 420 265" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <pattern id="mx-iso" width="52" height="30" patternUnits="userSpaceOnUse">
+                <path d="M0 0l52 30m0-30L0 30" fill="none" stroke="#b7c7d9" stroke-width=".8" />
+              </pattern>
+            </defs>
+            <rect width="420" height="265" fill="url(#mx-iso)" />
+            <g class="tower"></g>
+          </svg>
+          <div class="console">
+            <h1>積層模型</h1>
+            <label>階数 <input type="range" min="1" max="7" value="3" /></label
+            ><output>3 階</output>
+          </div>
+        </section>
+        <p class="area" aria-live="polite"></p>
+      </div>
+    </main>
+  </body>
+</html>

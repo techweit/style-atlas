@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Waypoint Navigator</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="hud" data-family="digital">
+    <main class="mock">
+      <header data-atlas-nav class="scene-mast row">
+        <h1>VECTOR NAV</h1>
+        <span class="small">ROUTE ACQUISITION</span>
+      </header>
+      <div class="navsys">
+        <svg id="navMap" viewBox="0 0 400 240" role="img" aria-label="目的地への方位">
+          <defs>
+            <pattern id="hudGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+              <path d="M0 0H20V20" fill="none" stroke="#21434c" />
+            </pattern>
+          </defs>
+          <rect width="400" height="240" fill="url(#hudGrid)" />
+          <g fill="none" stroke="#37676f">
+            <circle cx="200" cy="120" r="80" />
+            <circle cx="200" cy="120" r="50" />
+            <path d="M20 120H380M200 10V230" stroke-dasharray="3 5" />
+          </g>
+          <line
+            id="aim"
+            x1="200"
+            y1="120"
+            stroke="#9cd6bc"
+            stroke-width="2"
+            stroke-dasharray="6 4"
+          />
+          <g id="dots"></g>
+          <path d="M200 109l7 18-7-5-7 5z" fill="#c7fbec" />
+        </svg>
+        <aside>
+          <p>TARGET LOCK</p>
+          <h2 id="target"></h2>
+          <output id="bearing"></output>
+          <div id="waypoints">
+            <button type="button" data-choice="0">湾岸タワー</button
+            ><button type="button" data-choice="1">南ゲート</button
+            ><button type="button" data-choice="2">観測所</button>
+          </div>
+        </aside>
+      </div>
+    </main>
+  </body>
+</html>

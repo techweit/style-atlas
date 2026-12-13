@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Character Raster Lab</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="ascii" data-family="digital">
+    <main class="mock">
+      <header data-atlas-nav class="scene-mast">
+        <span class="small">CHARACTER RASTER LAB</span>
+        <h1>文字で描く陰影</h1>
+      </header>
+      <div class="raster">
+        <pre id="ascii" role="img" aria-label="文字の密度で描いた図形"></pre>
+      </div>
+      <div class="row">
+        <button id="saveText">テキストを書き出す</button
+        ><select id="object" aria-label="図形">
+          <option>球体</option>
+          <option>波紋</option>
+          <option>干渉縞</option></select
+        ><label class="range"
+          >光源角度
+          <input
+            type="range"
+            aria-label="光源角度"
+            id="light"
+            min="0"
+            max="360"
+            step="1"
+            value="35" /></label
+        ><label><input type="checkbox" id="invert" /> 階調反転</label>
+      </div>
+      <section class="presets" data-for="#light">
+        <strong>照明方向</strong>
+        <div>
+          <button type="button" data-set="225">左上</button
+          ><button type="button" data-set="315">右上</button
+          ><button type="button" data-set="90">下方</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Meteor Run</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="arcade" data-family="digital">
+    <main class="mock">
+      <header data-atlas-nav class="scene-mast station-head">
+        <b>✧ STARCADE</b><span>CABINET　07</span>
+        <h1 class="scene-heading">Meteor Run</h1>
+      </header>
+      <div class="cab">
+        <div class="marquee"><b>✦</b> METEOR RUN <b>✦</b></div>
+        <p class="record">HIGH SCORE　<span class="best">0000</span></p>
+        <div id="field">
+          <header><b id="points">SCORE 000</b><b id="level">ROUND 01</b></header>
+          <div id="targets"></div>
+          <p id="arcMsg" role="status">光った隕石を選んで撃破！</p>
+        </div>
+        <button id="coin">START / 10 ROUNDS</button>
+      </div>
+    </main>
+  </body>
+</html>

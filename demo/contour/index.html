@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Elevation Survey</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="contour" data-family="digital">
+    <main class="mock">
+      <header data-atlas-nav class="scene-mast">
+        <span class="small">TOPOGRAPHIC SURVEY</span>
+        <h1>標高断面の観測</h1>
+      </header>
+      <div class="relief">
+        <svg
+          id="reliefMap"
+          viewBox="0 0 420 230"
+          role="img"
+          aria-label="選択標高を強調した等高線"
+        ></svg>
+        <aside>
+          <b id="elev"></b>
+          <p>選択した等高線を橙色で表示。</p>
+        </aside>
+      </div>
+      <div class="row">
+        <label class="range"
+          >標高
+          <input
+            type="range"
+            aria-label="標高"
+            id="alt"
+            min="100"
+            max="1000"
+            step="50"
+            value="500" /></label
+        ><label><input type="checkbox" id="labels" checked /> 標高ラベル</label>
+      </div>
+      <section class="presets" data-for="#alt">
+        <strong>断面の比較</strong>
+        <div>
+          <button type="button" data-set="200">沢沿い　200 m</button
+          ><button type="button" data-set="500">中腹　500 m</button
+          ><button type="button" data-set="900">稜線　900 m</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

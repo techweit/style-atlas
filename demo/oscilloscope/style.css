@@ -1,0 +1,245 @@
+:root {
+  --paper: #122222;
+  --ink: #cef3cd;
+  --accent: #336451;
+  --panel: #182c2b;
+  --line: #54746c;
+  --radius: 7px;
+  --font: ui-monospace, Menlo, Consolas, monospace;
+}
+body[data-scene='oscilloscope'] .mock {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: center;
+}
+
+.mock {
+  box-sizing: border-box;
+  position: relative;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1rem/1.5 var(--font);
+  min-width: 0;
+  padding: clamp(16px, 4vw, 52px);
+  isolation: isolate;
+}
+.mock * {
+  box-sizing: border-box;
+}
+.mock h1,
+.mock h2,
+.mock h3,
+.mock p,
+.mock figure {
+  margin: 0;
+}
+.mock h1 {
+  font-size: clamp(1.7rem, 5vw, 3.7rem);
+  line-height: 1.03;
+  letter-spacing: -0.045em;
+}
+.mock h2 {
+  font-size: clamp(1.28rem, 3.1vw, 2.1rem);
+  line-height: 1.16;
+}
+.mock button,
+.mock input,
+.mock select,
+.mock textarea {
+  font: inherit;
+  color: inherit;
+  max-width: 100%;
+}
+.mock button {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 0.5em 0.85em;
+  cursor: pointer;
+}
+.mock button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.mock :focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
+}
+.mock .row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+.mock .small {
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+}
+.mock svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.mock .range {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+.mock input[type='range'] {
+  accent-color: var(--accent);
+  min-width: 75px;
+}
+.mock .reading {
+  font-variant-numeric: tabular-nums;
+}
+.mock output {
+  overflow-wrap: anywhere;
+}
+.mock button[aria-pressed='true'] {
+  font-weight: bold;
+}
+.mock pre {
+  max-width: 100%;
+  overflow: auto;
+  margin: 0;
+}
+.mock .row > * {
+  min-width: 0;
+}
+@media (max-width: 520px) {
+  .mock {
+    padding: 16px;
+  }
+  .mock button {
+    padding: 0.45em 0.65em;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mock * {
+    animation-duration: 0s !important;
+    transition-duration: 0s !important;
+  }
+}
+.mock {
+  background: #59655b;
+  color: #e5ead9;
+}
+.mock .scope {
+  border: 4px outset #7e897c;
+  padding: 14px;
+  background: #49594f;
+}
+.mock .scope header {
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+.mock .scopegrid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 10px;
+  align-items: center;
+  margin-top: 15px;
+}
+.mock .scopegrid svg {
+  background: #152a24;
+  border: 6px inset #435246;
+  border-radius: 12px;
+  width: 100%;
+}
+.mock .scopegrid aside {
+  display: grid;
+  gap: 12px;
+}
+.mock .scopegrid select {
+  background: #425348;
+  color: white;
+}
+.mock .scopegrid output {
+  color: #d2ecb1;
+}
+@media (max-width: 610px) {
+  .mock .scopegrid {
+    grid-template-columns: 1fr;
+  }
+  .mock .scopegrid aside {
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  }
+}
+.mock .presets {
+  display: flex;
+  gap: 12px 24px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 24px auto 0;
+  border-top: 1px solid;
+  padding: 16px 0 0;
+  font-size: 0.94rem;
+}
+.mock .presets div {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+.mock .presets button {
+  font: inherit;
+  border: var(--tool-border);
+  border-radius: var(--tool-shape);
+  box-shadow: var(--tool-shadow, none);
+  color: inherit;
+  background: var(--tool-face, transparent);
+  padding: 8px 14px;
+}
+.mock .presets button[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--panel);
+  border-color: var(--ink);
+}
+
+/* 部品見本 */
+.demo {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+}
+.demo .panel {
+  box-shadow: inset 0 0 20px #071310;
+  border: 2px solid #586c61;
+}
+.demo .panel h2 {
+  color: #c6e49d;
+  text-shadow: 0 0 5px #83c28b;
+}
+.demo input[type='range'] {
+  accent-color: #b5de8e;
+}
+.demo button {
+  border: 2px outset #688a76;
+}
+
+/* 入力・操作部品 */
+:root {
+  --signal: var(--ink);
+  --thumb-width: 10px;
+  --modal-border: 1px solid var(--signal);
+  --modal-shadow: inset 0 0 20px var(--groove), 0 0 24px #0006;
+  --tool-border: 1px solid currentColor;
+  --rail: 9px;
+  --track-shadow: inset 0 2px 4px #000b, 0 1px 1px #fff7;
+  --knob: 3px;
+  --grip: linear-gradient(
+    90deg,
+    #817866,
+    #fff1ce 20%,
+    #b2a895 49%,
+    #393022 50% 55%,
+    #beb098 56%,
+    #95856b
+  );
+  --edge: 1px solid #282519;
+  --grip-shadow: 0 2px 4px #0009;
+  --field-shadow: inset 1px 2px 4px #0004;
+  --tool-shadow: inset 0 1px #fff5, 0 2px 3px #0005;
+}

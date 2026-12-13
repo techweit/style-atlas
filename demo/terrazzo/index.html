@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fragment Samples｜人造石サンプル室</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="terrazzo" data-family="surface">
+    <main class="mock">
+      <div class="mx terrazzo">
+        <header data-atlas-nav class="scene-mast">
+          <b>Fragment Samples</b><small>仕上げ材カタログ</small>
+        </header>
+        <div class="slab" aria-label="選択した配合の石板"></div>
+        <section class="tray">
+          <div>
+            <span class="kicker">MATERIAL MIX</span>
+            <h1>石片の配合</h1>
+            <p>配合を選び、チップの密度と粒径を確認できます。</p>
+          </div>
+          <div class="recipes">
+            <button data-i="0">細粒</button><button data-i="1">粗粒</button
+            ><button data-i="2">ミックス</button>
+          </div>
+        </section>
+        <p class="result" aria-live="polite"></p>
+        <div class="estimate" data-base="880">
+          <label
+            >見本の大きさ
+            <select class="quantity">
+              <option value="1">100 × 100 mm</option>
+              <option value="3">200 × 200 mm</option>
+            </select></label
+          ><output aria-live="polite"></output
+          ><small
+            >厚さ 12
+            mm　／　水磨き仕上げ。天然石を使用しているため、一枚ずつ石片の配置が異なります。</small
+          >
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

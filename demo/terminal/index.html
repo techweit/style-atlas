@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Atlas Shell</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="terminal" data-family="digital">
+    <main class="mock">
+      <header data-atlas-nav class="scene-mast ttyhead">
+        <b>atlas@local</b><span>tty01 · POSIX shell</span>
+        <h1 class="scene-heading">Atlas Shell</h1>
+      </header>
+      <section class="console">
+        <p>ATLAS SHELL v2.4　/　PIER WEST</p>
+        <p>help でコマンド一覧を表示します。</p>
+        <pre id="history" aria-live="polite"></pre>
+        <form id="shell">
+          <label for="cmd">guest:~ $</label
+          ><input
+            id="cmd"
+            autocomplete="off"
+            autocapitalize="off"
+            spellcheck="false"
+            placeholder="help"
+          /><button>実行</button>
+        </form>
+      </section>
+      <nav class="row" aria-label="コマンド候補">
+        <button type="button" data-choice="0">help</button
+        ><button type="button" data-choice="1">ls</button
+        ><button type="button" data-choice="2">cat notes.txt</button
+        ><button type="button" data-choice="3">date</button
+        ><button type="button" data-choice="4">clear</button>
+      </nav>
+    </main>
+  </body>
+</html>

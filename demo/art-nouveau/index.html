@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Herbier Floréal｜季節の植物標本室</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="art-nouveau" data-family="print">
+    <main class="mock">
+      <div class="shell">
+        <header data-atlas-nav class="scene-mast mast">
+          <b>HERBIER FLORÉAL</b><span>植物標本室 / HERBARIUM</span>
+        </header>
+        <div class="spread">
+          <div>
+            <h1>Floréal</h1>
+            <p>つるの描く線、花の匂い、雨を受けた葉。採集帖をひらいて観察記録を読みます。</p>
+            <label
+              >採集標本
+              <select>
+                <option value="0">スイカズラ</option>
+                <option value="1">アイリス</option>
+                <option value="2">クレマチス</option>
+              </select></label
+            >
+          </div>
+          <div class="flower" aria-hidden="true">
+            <i style="--i: 0"></i><i style="--i: 1"></i><i style="--i: 2"></i><i style="--i: 3"></i
+            ><i style="--i: 4"></i><i style="--i: 5"></i><i style="--i: 6"></i
+            ><i style="--i: 7"></i>
+          </div>
+        </div>
+        <section data-page="0">
+          <aside class="well">
+            <i>Lonicera</i>
+            <h2>スイカズラ</h2>
+            <p>夕暮れ、白い花筒に近づくと甘い香りが強くなる。採集地は水路沿いの生垣。</p>
+          </aside>
+          <small class="accession">H–024　／　六月二日　晴　　花冠 32 mm</small>
+        </section>
+        <section data-page="1" hidden>
+          <aside class="well">
+            <i>Iris</i>
+            <h2>アイリス</h2>
+            <p>内側に向かう三枚と外に垂れる三枚。花弁は交互に立つ。観察地点は温室脇。</p>
+          </aside>
+          <small class="accession">H–061　／　五月九日　小雨　　草丈 64 cm</small>
+        </section>
+        <section data-page="2" hidden>
+          <aside class="well">
+            <i>Clematis</i>
+            <h2>クレマチス</h2>
+            <p>細い葉柄が支柱に巻きつき、花を明るい方へと持ち上げる。丘の斜面で観察。</p>
+          </aside>
+          <small class="accession">H–088　／　五月二十日　曇　　花径 11 cm</small>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

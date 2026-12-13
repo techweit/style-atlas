@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dot Screen｜網点スクリーン測定室</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="halftone" data-family="print">
+    <main class="mock">
+      <div class="shell">
+        <header data-atlas-nav class="scene-mast mast">
+          <b>DOT SCREEN</b><span>PRINT PREVIEW / 網点の校正室</span>
+        </header>
+        <div class="spread">
+          <div class="dots" role="img" aria-label="網点を並べた円形の色面"></div>
+          <div>
+            <h1>Dot<br />Screen.</h1>
+            <p>スクリーンの間隔を動かし、同じ図形が粒の集合に見える境目を探します。</p>
+            <label>網点ピッチ <input type="range" min="3" max="28" value="12" /></label
+            ><output>12 px</output>
+          </div>
+        </div>
+        <section class="presets" data-for="input[type=range]">
+          <strong>試し刷り</strong>
+          <div>
+            <button type="button" data-set="5">細目</button
+            ><button type="button" data-set="12">中目</button
+            ><button type="button" data-set="24">粗目</button>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

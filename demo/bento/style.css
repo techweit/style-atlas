@@ -1,0 +1,279 @@
+:root {
+  --paper: #292a27;
+  --ink: #21221e;
+  --accent: #4d6537;
+  --panel: #e2edab;
+  --line: #404139;
+  --radius: 23px;
+  --font: Arial, Helvetica, sans-serif;
+}
+
+.mx {
+  position: relative;
+  isolation: isolate;
+  line-height: 1.55;
+  overflow: hidden;
+  font-family: var(--font), sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+.mx * {
+  box-sizing: border-box;
+}
+.mx :is(h1, h2, h3, p, ul, ol, figure, dl, dd) {
+  margin: 0;
+}
+.mx h1,
+.mx h2 {
+  line-height: 1.14;
+}
+.mx h1 {
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  letter-spacing: -0.05em;
+}
+.mx h2 {
+  font-size: clamp(1.15rem, 2.4vw, 1.8rem);
+}
+.mx button,
+.mx input,
+.mx select {
+  font: inherit;
+  color: inherit;
+}
+.mx button,
+.mx select {
+  cursor: pointer;
+}
+.mx button {
+  padding: 0.5em 0.85em;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: var(--radius, 4px);
+}
+.mx :is(button, input, summary, select):focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+.mx svg {
+  display: block;
+  max-width: 100%;
+}
+.mx img {
+  max-width: 100%;
+}
+.mx .small {
+  font-size: 0.8em;
+}
+.mx .kicker {
+  font:
+    700 0.75em/1.4 ui-monospace,
+    monospace;
+  letter-spacing: 0.1em;
+}
+.mx [hidden] {
+  display: none !important;
+}
+.mx > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.mx button:disabled {
+  opacity: 0.5;
+}
+.mx.bento {
+  padding: clamp(16px, 4vw, 45px);
+  background: #252722;
+  color: #f5f5e9;
+  & header {
+    margin-bottom: 16px;
+  }
+  .tiles {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr;
+    gap: 10px;
+    color: #242820;
+  }
+  .tiles article {
+    padding: clamp(12px, 2.1vw, 26px);
+    border-radius: 20px;
+    min-width: 0;
+  }
+  .move {
+    grid-row: span 2;
+    background: #d5e998;
+    display: flex;
+    flex-direction: column;
+  }
+  .tiles h1,
+  .tiles h2 {
+    font-size: clamp(1.05rem, 2vw, 1.5rem);
+    margin: 8px 0;
+  }
+  .move > strong {
+    font-size: clamp(2.4rem, 6vw, 5rem);
+    letter-spacing: -0.07em;
+  }
+  .bars {
+    display: flex;
+    align-items: end;
+    gap: 3px;
+    height: 90px;
+    margin-top: auto;
+  }
+  .bars i {
+    background: #687b3f;
+    flex: 1;
+    border-radius: 4px;
+  }
+  .focus {
+    grid-column: span 2;
+    background: #c3b6e9;
+  }
+  .focus output {
+    display: block;
+    font-size: clamp(2.1rem, 5vw, 3.7rem);
+    font-weight: 650;
+    font-variant-numeric: tabular-nums;
+  }
+  .water {
+    background: #f5d9bd;
+  }
+  .rest {
+    background: #ffb78e;
+  }
+  .rest strong {
+    font-size: 1.6em;
+  }
+  .tiles button {
+    margin-top: 7px;
+    background: #292b23;
+    color: white;
+    border: 0;
+    border-radius: 50px;
+    padding: 5px 12px;
+    font-size: 0.85em;
+  }
+  @media (max-width: 630px) {
+    .tiles {
+      grid-template-columns: 1fr 1fr;
+    }
+    .move {
+      grid-row: auto;
+    }
+    .focus {
+      grid-column: auto;
+    }
+    .bars {
+      height: 52px;
+    }
+    .focus button {
+      display: block;
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mx * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+.mx.bento .focus select {
+  margin-top: 8px;
+}
+.mx.bento .habits {
+  grid-column: 1/-1;
+  display: flex;
+  align-items: center;
+  gap: 12px 30px;
+  flex-wrap: wrap;
+  background: #b1dce2;
+  --field-face: #ffffff70;
+  --check-shape: 50%;
+}
+.mx.bento .habits h2 {
+  margin: 3px 0;
+}
+.mx.bento .habit-list {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  justify-content: space-evenly;
+}
+.mx.bento .habit-list label {
+  padding: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.mx.bento .habit-list label:has(:checked) {
+  text-decoration: line-through;
+  opacity: 0.73;
+}
+@media (max-width: 580px) {
+  .mx.bento .habit-list {
+    display: grid;
+    gap: 5px;
+    justify-content: start;
+    font-size: 0.92rem;
+  }
+}
+
+/* 部品見本 */
+.demo {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+}
+.demo {
+  color: #faf8e5;
+}
+.demo .panel,
+.demo details,
+.demo dialog {
+  background: #e2edab;
+  color: #22291c;
+  border: 0;
+  border-radius: 23px;
+}
+.demo .panel:nth-of-type(3n + 2) {
+  background: #c5b7eb;
+}
+.demo .panel:nth-of-type(3n) {
+  background: #ffbc91;
+}
+.demo button {
+  border: 0;
+  background: #272822;
+  color: #fff;
+  border-radius: 30px;
+}
+.demo h2 {
+  letter-spacing: -0.045em;
+}
+@media (min-width: 900px) {
+  .demo .lab {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .demo .panel {
+    grid-column: span 2;
+  }
+  .demo .panel:nth-child(1),
+  .demo .panel:nth-child(4) {
+    grid-column: span 4;
+  }
+}
+
+/* 入力・操作部品 */
+:root {
+  --foot: var(--panel);
+}
+.mx.bento > header {
+  color: #f5f8e9;
+}
+.site-colophon .atlas-kit.demo {
+  background: #e2edab;
+  color: #21221e;
+}

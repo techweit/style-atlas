@@ -1,0 +1,233 @@
+:root {
+  --paper: #23332d;
+  --ink: #f7e7c3;
+  --accent: #d7ae67;
+  --panel: #314039;
+  --line: #ae884e;
+  --radius: 5px;
+  --font: Georgia, serif;
+}
+
+.mock {
+  background: repeating-linear-gradient(95deg, #26352d 0 2px, #28372f 3px 6px);
+  font-family: Georgia, serif;
+  color: #efddb5;
+  padding: clamp(16px, 4vw, 52px);
+}
+.maker,
+.engine {
+  max-width: 920px;
+  margin: auto;
+}
+.maker {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1em;
+  border-block: 3px double #aa8e60;
+  padding: 0.7em 0;
+  color: #e0c08b;
+  letter-spacing: 0.1em;
+}
+.maker span,
+.plate small {
+  font-size: 0.82rem;
+}
+.engine {
+  margin-block: clamp(24px, 5vw, 56px);
+  padding: clamp(16px, 3vw, 36px);
+  border: 5px ridge #a78956;
+  background:
+    radial-gradient(circle at 9px 9px, #ad925e 2px, transparent 4px),
+    radial-gradient(circle at calc(100% - 9px) 9px, #ad925e 2px, transparent 4px), #32433a;
+  box-shadow: 0 10px 24px #142019;
+}
+.plate {
+  text-align: center;
+}
+.plate small {
+  letter-spacing: 0.24em;
+  color: #e1c18d;
+}
+.plate h1 {
+  font-size: clamp(1.7rem, 4vw, 3rem);
+  margin: 0.25em 0;
+}
+.plate p {
+  margin: 0.5em auto;
+  line-height: 1.7;
+}
+.machines {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(10px, 1fr) minmax(0, 1fr);
+  align-items: center;
+  max-width: 660px;
+  margin: 2em auto;
+}
+.machines figure {
+  margin: 0;
+  min-width: 0;
+}
+.machines svg {
+  width: 100%;
+  display: block;
+}
+.machines figcaption,
+.console label {
+  display: flex;
+  gap: 0.4em;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.machines output,
+.console output {
+  font: 600 1rem monospace;
+  color: #fae3ad;
+}
+.pipe {
+  height: 15px;
+  background: linear-gradient(#725735, #e1c58d, #9f7947, #5e462d);
+  border-inline: 4px ridge #bf9d67;
+}
+.console {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  border-top: 3px double #a68e62;
+  padding-top: 1em;
+}
+.console input {
+  flex: 1 1 130px;
+  min-width: 80px;
+  accent-color: #c9a465;
+}
+.console button {
+  background: linear-gradient(#e8cda0, #b79a68);
+  border: 2px outset #c0a578;
+  color: #2f291c;
+  padding: 0.45em 0.85em;
+}
+.needle {
+  transform: rotate(-120deg);
+  transition: transform 0.25s;
+}
+.wheel {
+  transform-origin: 0 0;
+}
+@media (max-width: 470px) {
+  .machines {
+    grid-template-columns: 1fr 16px 1fr;
+  }
+  .maker {
+    letter-spacing: 0;
+  }
+  .machines figcaption {
+    font-size: 0.85rem;
+  }
+}
+.mock .presets {
+  display: flex;
+  gap: 12px 24px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 24px auto 0;
+  border-top: 1px solid;
+  padding: 16px 0 0;
+  font-size: 0.94rem;
+}
+.mock .presets div {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+.mock .presets button {
+  font: inherit;
+  border: var(--tool-border);
+  border-radius: var(--tool-shape);
+  box-shadow: var(--tool-shadow, none);
+  color: inherit;
+  background: var(--tool-face, transparent);
+  padding: 8px 14px;
+}
+.mock .presets button[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--panel);
+  border-color: var(--ink);
+}
+.mock .fold {
+  margin: 24px auto 0;
+  max-width: 100%;
+  font-size: 0.96rem;
+  line-height: 1.8;
+}
+.mock .fold > summary {
+  font-weight: 600;
+}
+.mock .fold p {
+  max-width: 55em;
+}
+.mock .presets,
+.mock .fold {
+  max-width: 920px;
+  color: #f1d9a4;
+  border-top: 3px double #b19761;
+}
+.mock .presets button {
+  background: linear-gradient(#4c5745, #273a33);
+  border: 2px ridge #cda760;
+}
+
+/* 部品見本 */
+.demo {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+}
+.demo .panel,
+.demo dialog {
+  border: 3px double #bf9c65;
+  background: #304038;
+  box-shadow: inset 0 0 0 4px #29352f;
+}
+.demo button {
+  background: linear-gradient(#dbc389, #b28d53);
+  color: #282218;
+  border: 2px outset #d6bb80;
+}
+.demo details > summary {
+  padding: 8px;
+}
+.demo input[type='range'] {
+  accent-color: #bd8e4a;
+}
+
+/* 入力・操作部品 */
+:root {
+  --rail: 9px;
+  --track-shadow: inset 0 2px 4px #000b, 0 1px 1px #fff7;
+  --knob: 3px;
+  --grip: linear-gradient(
+    90deg,
+    #817866,
+    #fff1ce 20%,
+    #b2a895 49%,
+    #393022 50% 55%,
+    #beb098 56%,
+    #95856b
+  );
+  --edge: 1px solid #282519;
+  --grip-shadow: 0 2px 4px #0009;
+  --field-shadow: inset 1px 2px 4px #0004;
+  --tool-shadow: inset 0 1px #fff5, 0 2px 3px #0005;
+  --signal: #e4bf73;
+  --tool-border: 1px solid #dfbf76;
+  --modal-border: 5px double #d6af69;
+  --modal-shadow: inset 0 0 0 5px var(--panel), inset 0 0 0 6px #ceaf6999, 0 18px 56px #0007;
+}
+.mock .maker {
+  padding-block: 14px;
+  border-block: 4px double #c6a260;
+  color: #f4db9c;
+}

@@ -1,0 +1,179 @@
+:root {
+  --paper: #fff4df;
+  --ink: #343744;
+  --accent: #287d76;
+  --panel: #ffe2af;
+  --line: #e3b675;
+  --radius: 2px;
+  --font: Arial, Helvetica, sans-serif;
+}
+
+.mx {
+  position: relative;
+  isolation: isolate;
+  line-height: 1.55;
+  overflow: hidden;
+  font-family: var(--font), sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+.mx * {
+  box-sizing: border-box;
+}
+.mx :is(h1, h2, h3, p, ul, ol, figure, dl, dd) {
+  margin: 0;
+}
+.mx h1,
+.mx h2 {
+  line-height: 1.14;
+}
+.mx h1 {
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  letter-spacing: -0.05em;
+}
+.mx h2 {
+  font-size: clamp(1.15rem, 2.4vw, 1.8rem);
+}
+.mx button,
+.mx input,
+.mx select {
+  font: inherit;
+  color: inherit;
+}
+.mx button,
+.mx select {
+  cursor: pointer;
+}
+.mx button {
+  padding: 0.5em 0.85em;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: var(--radius, 4px);
+}
+.mx :is(button, input, summary, select):focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+.mx svg {
+  display: block;
+  max-width: 100%;
+}
+.mx img {
+  max-width: 100%;
+}
+.mx .small {
+  font-size: 0.8em;
+}
+.mx .kicker {
+  font:
+    700 0.75em/1.4 ui-monospace,
+    monospace;
+  letter-spacing: 0.1em;
+}
+.mx [hidden] {
+  display: none !important;
+}
+.mx > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.mx button:disabled {
+  opacity: 0.5;
+}
+.mx.flat {
+  background: #ffdeb2;
+  color: #493e3a;
+  padding: clamp(16px, 4vw, 42px);
+  & section {
+    text-align: center;
+    padding: 22px 0;
+    display: grid;
+    justify-items: center;
+    gap: 14px;
+  }
+  .shape {
+    width: 110px;
+    height: 110px;
+    background: #ec725a;
+    border-radius: 50%;
+  }
+  .shape.s1 {
+    background: #368e82;
+    border-radius: 0;
+    clip-path: polygon(50% 0, 100% 100%, 0 100%);
+  }
+  .shape.s2 {
+    background: #566896;
+    border-radius: 0;
+  }
+  .options {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  & button {
+    border: 0;
+    border-radius: 2px;
+    padding: 9px 20px;
+    background: #27796d;
+    color: white;
+  }
+  .reply {
+    min-height: 1.5em;
+  }
+  & h1 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mx * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* 部品見本 */
+.demo {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+}
+.demo .panel,
+.demo dialog,
+.demo details {
+  border: 0;
+  background: #ffe2af;
+  box-shadow: none;
+}
+.demo .panel:nth-of-type(even) {
+  background: #bde1d8;
+}
+.demo button {
+  border: 0;
+  background: #26746e;
+  color: white;
+  box-shadow: none;
+  font-weight: 700;
+}
+.demo button:hover {
+  background: #384475;
+}
+.demo h1,
+.demo h2 {
+  letter-spacing: -0.045em;
+}
+
+/* 入力・操作部品 */
+:root {
+  --knob: 0;
+  --thumb-width: 12px;
+  --rail: 3px;
+  --grip-shadow: none;
+  --modal-border: 3px solid var(--ink);
+  --field-edge: 2px solid var(--ink);
+  --check-shape: 0;
+  --tool-border: 1px solid currentColor;
+}

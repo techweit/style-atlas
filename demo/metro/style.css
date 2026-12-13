@@ -1,0 +1,228 @@
+:root {
+  --paper: #262b36;
+  --ink: #fff;
+  --accent: #aadce8;
+  --panel: #2a7184;
+  --line: #8c9ba9;
+  --radius: 0;
+  --font: Arial, Helvetica, sans-serif;
+}
+
+.mx {
+  position: relative;
+  isolation: isolate;
+  line-height: 1.55;
+  overflow: hidden;
+  font-family: var(--font), sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+.mx * {
+  box-sizing: border-box;
+}
+.mx :is(h1, h2, h3, p, ul, ol, figure, dl, dd) {
+  margin: 0;
+}
+.mx h1,
+.mx h2 {
+  line-height: 1.14;
+}
+.mx h1 {
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  letter-spacing: -0.05em;
+}
+.mx h2 {
+  font-size: clamp(1.15rem, 2.4vw, 1.8rem);
+}
+.mx button,
+.mx input,
+.mx select {
+  font: inherit;
+  color: inherit;
+}
+.mx button,
+.mx select {
+  cursor: pointer;
+}
+.mx button {
+  padding: 0.5em 0.85em;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: var(--radius, 4px);
+}
+.mx :is(button, input, summary, select):focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+.mx svg {
+  display: block;
+  max-width: 100%;
+}
+.mx img {
+  max-width: 100%;
+}
+.mx .small {
+  font-size: 0.8em;
+}
+.mx .kicker {
+  font:
+    700 0.75em/1.4 ui-monospace,
+    monospace;
+  letter-spacing: 0.1em;
+}
+.mx [hidden] {
+  display: none !important;
+}
+.mx > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.mx button:disabled {
+  opacity: 0.5;
+}
+.mx.metro {
+  padding: clamp(16px, 4vw, 45px);
+  background: #242b37;
+  color: #fff;
+  & header {
+    border-bottom: 1px solid #536074;
+    padding-bottom: 11px;
+  }
+  & h1 {
+    font-weight: 300;
+    margin: 19px 0 3px;
+  }
+  .board {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.4fr;
+    grid-template-rows: repeat(2, minmax(68px, auto));
+    gap: 6px;
+    margin: 19px 0 13px;
+    max-width: 760px;
+  }
+  .board button {
+    border: 0;
+    padding: 10px 16px;
+    border-radius: 0;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    text-align: left;
+    background: #2b7388;
+  }
+  .board b {
+    font-size: 2em;
+    line-height: 1;
+    font-weight: 400;
+  }
+  .board button:nth-child(2) {
+    background: #ac6648;
+    grid-row: span 2;
+    display: grid;
+    align-content: space-between;
+  }
+  .board button:nth-child(3) {
+    background: #78607e;
+  }
+  .board button:nth-child(4) {
+    background: #506c65;
+    grid-column: 1;
+  }
+  .board button[aria-pressed='true'] {
+    outline: 2px solid white;
+    outline-offset: -5px;
+  }
+  .board button:active {
+    transform: scale(0.98);
+  }
+  & article {
+    padding: 13px 0;
+    border-top: 1px solid #718194;
+  }
+  & h2 {
+    font-size: 1.3em;
+    margin-bottom: 4px;
+  }
+  @media (max-width: 540px) {
+    .board {
+      grid-template-columns: 1.2fr 1fr;
+    }
+    .board button:nth-child(4) {
+      grid-column: 2;
+      grid-row: 3;
+    }
+    .board button:nth-child(3) {
+      grid-row: span 2;
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mx * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* 部品見本 */
+.demo {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+}
+.demo .panel,
+.demo dialog {
+  background: #286a7b;
+  color: #fff;
+  border: 0;
+  border-radius: 0;
+}
+.demo .panel:nth-child(even) {
+  background: #546b91;
+}
+.demo h1,
+.demo h2 {
+  font-weight: 300;
+  letter-spacing: -0.035em;
+}
+.demo button {
+  border: 2px solid white;
+  background: transparent;
+  color: #fff;
+  border-radius: 0;
+}
+.demo button:active {
+  background: white;
+  color: #263b48;
+}
+.demo summary {
+  padding-left: 0;
+  border-bottom: 1px solid #b4d6df;
+}
+@media (min-width: 900px) {
+  .demo .lab {
+    gap: 6px;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+  .demo .panel {
+    grid-column: span 2;
+  }
+  .demo .panel:nth-child(4n + 1),
+  .demo .panel:nth-child(4n + 4) {
+    grid-column: span 3;
+  }
+}
+
+/* 入力・操作部品 */
+:root {
+  --knob: 0;
+  --thumb-width: 12px;
+  --rail: 3px;
+  --grip-shadow: none;
+  --modal-border: 3px solid var(--ink);
+  --field-edge: 2px solid var(--ink);
+  --check-shape: 0;
+  --tool-border: 1px solid currentColor;
+}

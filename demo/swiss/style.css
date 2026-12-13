@@ -1,0 +1,254 @@
+:root {
+  --paper: #fcf7eb;
+  --ink: #151612;
+  --accent: #bb281e;
+  --panel: #fcf7eb;
+  --line: #151612;
+  --radius: 0;
+  --font: Arial, Helvetica, sans-serif;
+}
+
+.mock {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+  container-type: inline-size;
+  isolation: isolate;
+}
+.mock * {
+  box-sizing: border-box;
+}
+.mock h1,
+.mock h2,
+.mock h3,
+.mock p,
+.mock figure {
+  margin: 0;
+}
+.mock .shell {
+  max-width: 1160px;
+  margin: auto;
+  padding: clamp(20px, 5vw, 65px);
+}
+.mock .mast {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  border-bottom: 1px solid;
+  padding-bottom: 12px;
+  font: 700 0.78rem/1.45 system-ui;
+  letter-spacing: 0.1em;
+}
+.mock h1 {
+  font-size: clamp(2.7rem, 8.5vw, 7rem);
+  line-height: 0.96;
+  letter-spacing: -0.06em;
+  margin: 0.32em 0;
+}
+.mock h2 {
+  font-size: clamp(1.4rem, 3.3vw, 2.15rem);
+  line-height: 1.15;
+  margin: 0.6em 0 0.35em;
+}
+.mock h3 {
+  font-size: 1.13rem;
+  margin: 0.5em 0;
+}
+.mock p {
+  line-height: 1.8;
+  max-width: 65ch;
+}
+.mock button,
+.mock select,
+.mock input {
+  font: inherit;
+  color: inherit;
+  max-width: 100%;
+}
+.mock button,
+.mock select {
+  padding: 0.55em 0.95em;
+  border: 1px solid;
+  background: var(--panel);
+  cursor: pointer;
+}
+.mock input[type='range'] {
+  width: min(100%, 22rem);
+  accent-color: var(--accent);
+}
+.mock label,
+.mock fieldset {
+  line-height: 1.6;
+}
+.mock button[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--paper);
+}
+.mock .buttons {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  margin: 1rem 0;
+}
+.mock .spread {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: clamp(16px, 5vw, 64px);
+  align-items: center;
+}
+.mock .cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr));
+  gap: 1rem;
+  margin-top: 1.2rem;
+}
+.mock .label {
+  font: 700 0.77rem/1.5 system-ui;
+  letter-spacing: 0.1em;
+}
+.mock .folio {
+  font: 0.83rem/1.5 monospace;
+}
+.mock .art {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.mock output {
+  display: block;
+  margin: 0.8rem 0;
+  line-height: 1.5;
+}
+.mock details {
+  border-top: 1px solid;
+  padding: 0.7em 0;
+}
+.mock summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+.mock details p {
+  padding: 0.7em 0;
+}
+.mock [hidden] {
+  display: none !important;
+}
+.mock .well {
+  padding: clamp(16px, 3vw, 35px);
+  border: 1px solid;
+}
+.mock .giant {
+  text-align: center;
+  font-size: clamp(4rem, 15vw, 11rem);
+  line-height: 1.05;
+  letter-spacing: -0.08em;
+}
+@container (max-width:650px) {
+  .mock .spread {
+    grid-template-columns: 1fr;
+  }
+  .mock .shell {
+    padding: 22px 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mock * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+.mock .sw-head {
+  display: flex;
+  background: #f74735;
+  color: #151612;
+  overflow: hidden;
+  align-items: stretch;
+  padding: 1rem 3%;
+  gap: 10%;
+  justify-content: space-between;
+}
+.mock .sw-head h1 {
+  font-weight: 850;
+  font-size: clamp(5rem, 14vw, 12rem);
+  line-height: 0.82;
+}
+.mock .sw-bars {
+  width: 46%;
+  transform: skew(-30deg);
+  background: repeating-linear-gradient(90deg, #141512 0 13%, transparent 13% 28%);
+}
+.mock .sw-row {
+  border-top: 2px solid;
+  display: grid;
+  grid-template-columns: 5em 1fr;
+  gap: 8px;
+  padding: 1em 0;
+}
+.mock .sw-row span {
+  grid-column: 2;
+  font-size: 0.85rem;
+}
+.mock .session summary {
+  list-style: none;
+  grid-template-columns: 4em 1fr 2em;
+}
+.mock .session summary:after {
+  content: '＋';
+  grid-column: 3;
+  grid-row: 1;
+  color: var(--accent);
+  font-weight: bold;
+}
+.mock .session[open] summary:after {
+  content: '−';
+}
+.mock .session p {
+  padding: 0 0 22px 1em;
+  border-left: 5px solid var(--accent);
+  margin: 0 0 18px;
+}
+.mock .sw-row time {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+/* 部品見本 */
+.demo {
+  font-family: var(--font);
+}
+.demo .panel {
+  border: 0;
+  border-top: 5px solid var(--ink);
+}
+.demo h1,
+.demo h2 {
+  letter-spacing: -0.055em;
+  font-weight: 800;
+}
+.demo button {
+  border-radius: 0;
+  border-bottom: 3px solid currentColor;
+}
+.demo summary {
+  font-weight: 750;
+}
+
+/* 入力・操作部品 */
+:root {
+  --knob: 0;
+  --thumb-width: 12px;
+  --rail: 3px;
+  --grip-shadow: none;
+  --modal-border: 3px solid var(--ink);
+  --field-edge: 2px solid var(--ink);
+  --check-shape: 0;
+  --tool-border: 1px solid currentColor;
+}
+.mock .scene-mast {
+  border-bottom: 5px solid var(--accent);
+}
+.mast > b {
+  color: var(--accent);
+}

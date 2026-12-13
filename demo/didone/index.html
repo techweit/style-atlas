@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Maison Ligne｜見出し書体の試し組み</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="didone" data-family="print">
+    <main class="mock">
+      <div class="shell">
+        <header data-atlas-nav class="scene-mast mast">
+          <b>MAISON LIGNE</b><span>TYPE SALON / 見出し書体</span>
+          <h1 class="scene-heading">Maison Ligne</h1>
+        </header>
+        <div class="type-salon">
+          <small>DISPLAY FACE · ROMAN / ITALIC</small>
+          <div class="giant">Éclat</div>
+          <span>細い横画と伸びやかな曲線のための試し組み。</span>
+        </div>
+        <div class="spread">
+          <label>見本の言葉 <input type="text" value="Éclat" maxlength="18" /></label>
+          <div class="buttons">
+            <button type="button" data-pick="0" aria-pressed="true">Roman</button
+            ><button type="button" data-pick="1" aria-pressed="false">Italic</button>
+          </div>
+        </div>
+        <label class="tracking"
+          >Letter spacing　<input type="range" min="-10" max="16" value="-8" /><output
+            >−0.08 em</output
+          ></label
+        >
+      </div>
+    </main>
+  </body>
+</html>

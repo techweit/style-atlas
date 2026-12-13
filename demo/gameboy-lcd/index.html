@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pond Watch</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="gameboy-lcd" data-family="digital">
+    <main class="mock">
+      <header data-atlas-nav class="scene-mast station-head">
+        <b>POOL CLUB</b><span>POCKET SERIES　02</span>
+      </header>
+      <div class="pocket">
+        <div class="lcd">
+          <small>FIELD GAME / POND WATCH</small>
+          <h1>つりの時間</h1>
+          <div class="pond"><span>♟</span><i id="bob">●</i><b id="hook">≈ ≈ ≈ ≈ ≈ ≈</b></div>
+          <output id="fish" role="status">糸をたらして魚を待とう。</output>
+        </div>
+        <div class="row"><b id="score">CATCH 00</b><button id="cast">A　糸をたらす</button></div>
+      </div>
+    </main>
+  </body>
+</html>

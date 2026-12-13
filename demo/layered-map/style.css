@@ -1,0 +1,264 @@
+:root {
+  --paper: #e4ead7;
+  --ink: #334b40;
+  --accent: #39766b;
+  --panel: #fffdf1;
+  --line: #bec9b2;
+  --radius: 9px;
+  --font: Arial, Helvetica, sans-serif;
+}
+
+.mx {
+  position: relative;
+  isolation: isolate;
+  line-height: 1.55;
+  overflow: hidden;
+  font-family: var(--font), sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+.mx * {
+  box-sizing: border-box;
+}
+.mx :is(h1, h2, h3, p, ul, ol, figure, dl, dd) {
+  margin: 0;
+}
+.mx h1,
+.mx h2 {
+  line-height: 1.14;
+}
+.mx h1 {
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  letter-spacing: -0.05em;
+}
+.mx h2 {
+  font-size: clamp(1.15rem, 2.4vw, 1.8rem);
+}
+.mx button,
+.mx input,
+.mx select {
+  font: inherit;
+  color: inherit;
+}
+.mx button,
+.mx select {
+  cursor: pointer;
+}
+.mx button {
+  padding: 0.5em 0.85em;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: var(--radius, 4px);
+}
+.mx :is(button, input, summary, select):focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+.mx svg {
+  display: block;
+  max-width: 100%;
+}
+.mx img {
+  max-width: 100%;
+}
+.mx .small {
+  font-size: 0.8em;
+}
+.mx .kicker {
+  font:
+    700 0.75em/1.4 ui-monospace,
+    monospace;
+  letter-spacing: 0.1em;
+}
+.mx [hidden] {
+  display: none !important;
+}
+.mx > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.mx button:disabled {
+  opacity: 0.5;
+}
+.mx.layered-map {
+  background: #e7eddd;
+  color: #30483a;
+  & header {
+    padding: 13px 4%;
+    background: #fffdf1;
+  }
+  .map {
+    position: relative;
+    isolation: isolate;
+  }
+  .mapplane {
+    position: relative;
+  }
+  .mapplane > svg {
+    width: 100%;
+    height: auto;
+    background: #dce3cd;
+  }
+  .map h1 {
+    position: absolute;
+    left: 3%;
+    top: 5%;
+    font-size: clamp(1.15rem, 3vw, 2.3rem);
+    background: #fffcf0dc;
+    border-radius: 7px;
+    padding: 5px 12px;
+  }
+  .map button {
+    position: absolute;
+    transform: translate(-50%, -100%);
+    border: 2px solid white;
+    background: #a56750;
+    color: white;
+    border-radius: 50% 50% 50% 3px;
+    width: 35px;
+    height: 35px;
+    line-height: 1;
+    padding: 0;
+    box-shadow: 1px 2px 4px #46564844;
+    font-weight: bold;
+  }
+  .map button[aria-pressed='true'] {
+    background: #226e61;
+    outline: 2px solid #226e61;
+  }
+  .map [data-stop='0'] {
+    left: 73%;
+    top: 42.3%;
+  }
+  .map [data-stop='1'] {
+    left: 47.7%;
+    top: 55%;
+  }
+  .map [data-stop='2'] {
+    left: 37.3%;
+    top: 72.7%;
+  }
+  .legend {
+    position: absolute;
+    left: 3%;
+    bottom: 4%;
+    padding: 9px 13px;
+    border-radius: 7px;
+    background: #fffdf1ee;
+    box-shadow: 0 2px 5px #46603722;
+  }
+  .legend p {
+    font-size: 0.85em;
+  }
+  @media (max-width: 550px) {
+    .map h1 {
+      font-size: 1rem;
+    }
+    .map button {
+      width: 27px;
+      height: 27px;
+    }
+    .legend {
+      position: static;
+      border-radius: 0;
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mx * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+.mx.layered-map .walks {
+  padding: 24px 4% 32px;
+}
+.mx.layered-map .walks h2 {
+  font-size: 1.06rem;
+  margin-bottom: 15px;
+}
+.mx.layered-map .walks > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
+  gap: 10px;
+}
+.mx.layered-map .walks button {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  justify-content: space-between;
+  text-align: left;
+  padding: 13px;
+  border: 1px solid #64745c55;
+  background: #fffdf1;
+}
+.mx.layered-map .walks button[aria-pressed='true'] {
+  background: #23665b;
+  color: white;
+}
+.mx.layered-map .walks span {
+  flex: 1;
+  font-weight: 700;
+}
+.mx.layered-map .walks small {
+  display: block;
+  margin-top: 3px;
+  font-weight: 400;
+  font-size: 0.8rem;
+}
+.mx.layered-map .walks b {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid;
+}
+.mx.layered-map .walks strong {
+  font-size: 0.94rem;
+}
+
+/* 部品見本 */
+.demo {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+}
+.demo {
+  background-image:
+    repeating-linear-gradient(32deg, transparent 0 48px, #fffbea 49px 52px, transparent 53px 91px),
+    repeating-linear-gradient(
+      -54deg,
+      transparent 0 99px,
+      #b2c8b4 100px 105px,
+      transparent 106px 162px
+    );
+}
+.demo .panel,
+.demo dialog {
+  border: 1px solid #b5c0ab;
+  box-shadow: 0 3px 12px #475f4730;
+}
+.demo button {
+  border: 1px solid #8ba59b;
+  background: #edf4e4;
+  color: #30594f;
+  border-radius: 6px;
+}
+.demo summary {
+  border-left: 5px solid #cc7058;
+  padding-left: 12px;
+}
+
+/* 入力・操作部品 */
+.mx.layered-map .legend {
+  max-width: 24rem;
+}
+@media (min-width: 551px) and (max-width: 920px) {
+  .mx.layered-map .legend {
+    position: static;
+    max-width: none;
+  }
+}
