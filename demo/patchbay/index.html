@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Modular Patch Lab</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="patchbay" data-family="digital">
+    <main class="mock">
+      <header data-atlas-nav class="scene-mast row">
+        <h1>Modular Patch Lab</h1>
+        <span class="small">SIGNAL ROUTING</span>
+      </header>
+      <div class="rack">
+        <div>
+          <h2>OSC</h2>
+          <div class="knob"></div>
+          <label
+            >波形
+            <select id="osc">
+              <option>Sine</option>
+              <option>Sawtooth</option>
+              <option>Square</option>
+            </select></label
+          ><button id="outJack">● OUT</button>
+        </div>
+        <div>
+          <h2>FILTER</h2>
+          <div class="knob"></div>
+          <label class="range"
+            >Cutoff Hz
+            <input
+              type="range"
+              aria-label="Cutoff Hz"
+              id="cut"
+              min="120"
+              max="4000"
+              step="20"
+              value="900" /></label
+          ><button id="inJack">● IN</button>
+        </div>
+        <div>
+          <h2>OUTPUT</h2>
+          <div class="knob"></div>
+          <button id="sound">試聴</button
+          ><svg id="patchline" viewBox="0 0 140 30" aria-hidden="true"></svg>
+        </div>
+      </div>
+      <p id="cable" role="status">OSC OUT を選び、FILTER IN に接続してください。</p>
+      <section class="presets" data-for="#cut">
+        <strong>FILTER BANK</strong>
+        <div>
+          <button type="button" data-set="240">LOW　240 Hz</button
+          ><button type="button" data-set="1200">MID　1200 Hz</button
+          ><button type="button" data-set="3600">HIGH　3600 Hz</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

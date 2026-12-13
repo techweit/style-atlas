@@ -1,0 +1,290 @@
+:root {
+  --paper: #202e46;
+  --ink: #e6f1f4;
+  --accent: #287477;
+  --panel: #2e405a;
+  --line: #677d93;
+  --radius: 12px;
+  --font: Arial, Helvetica, sans-serif;
+}
+
+.mock {
+  box-sizing: border-box;
+  position: relative;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1rem/1.5 var(--font);
+  min-width: 0;
+  padding: clamp(16px, 4vw, 52px);
+  isolation: isolate;
+}
+.mock * {
+  box-sizing: border-box;
+}
+.mock h1,
+.mock h2,
+.mock h3,
+.mock p,
+.mock figure {
+  margin: 0;
+}
+.mock h1 {
+  font-size: clamp(1.7rem, 5vw, 3.7rem);
+  line-height: 1.03;
+  letter-spacing: -0.045em;
+}
+.mock h2 {
+  font-size: clamp(1.28rem, 3.1vw, 2.1rem);
+  line-height: 1.16;
+}
+.mock button,
+.mock input,
+.mock select,
+.mock textarea {
+  font: inherit;
+  color: inherit;
+  max-width: 100%;
+}
+.mock button {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 0.5em 0.85em;
+  cursor: pointer;
+}
+.mock button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.mock :focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
+}
+.mock .row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+.mock .small {
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+}
+.mock svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.mock .range {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+.mock input[type='range'] {
+  accent-color: var(--accent);
+  min-width: 75px;
+}
+.mock .reading {
+  font-variant-numeric: tabular-nums;
+}
+.mock output {
+  overflow-wrap: anywhere;
+}
+.mock button[aria-pressed='true'] {
+  font-weight: bold;
+}
+.mock pre {
+  max-width: 100%;
+  overflow: auto;
+  margin: 0;
+}
+.mock .row > * {
+  min-width: 0;
+}
+@media (max-width: 520px) {
+  .mock {
+    padding: 16px;
+  }
+  .mock button {
+    padding: 0.45em 0.65em;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mock * {
+    animation-duration: 0s !important;
+    transition-duration: 0s !important;
+  }
+}
+.mock {
+  background: #24334a;
+  color: #dceae9;
+}
+.mock .palette {
+  display: grid;
+  grid-template-columns: minmax(180px, 260px) 1fr;
+  gap: 24px;
+  align-items: center;
+  margin-top: 20px;
+}
+.mock .wheel {
+  position: relative;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #1e2a3f;
+}
+.mock .wheel button {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  border: none;
+  border-radius: 0;
+  background: #425d70;
+  color: #e0f7ed;
+  font-size: 1.5rem;
+}
+.mock .wheel button small {
+  display: block;
+  font-size: 0.75rem;
+}
+.mock .wheel button:nth-child(1) {
+  clip-path: polygon(50% 49.5%, 0 0, 100% 0);
+  padding: 0 0 60%;
+}
+.mock .wheel button:nth-child(2) {
+  clip-path: polygon(50.5% 50%, 100% 0, 100% 100%);
+  padding: 0 0 0 62%;
+}
+.mock .wheel button:nth-child(3) {
+  clip-path: polygon(50% 50.5%, 100% 100%, 0 100%);
+  padding: 62% 0 0;
+}
+.mock .wheel button:nth-child(4) {
+  clip-path: polygon(49.5% 50%, 0 100%, 0 0);
+  padding: 0 62% 0 0;
+}
+.mock .wheel button[aria-pressed='true'],
+.mock .wheel button:focus-visible,
+.mock .wheel button:hover {
+  background: #96dcbf;
+  color: #1c3d38;
+}
+.mock .hub {
+  position: absolute;
+  inset: 38%;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  background: #26384d;
+}
+.mock .palette output {
+  display: block;
+  min-height: 56px;
+  padding: 8px;
+  margin: 8px 0;
+  border-block: 1px solid #6c8297;
+  overflow-wrap: anywhere;
+}
+.mock .palette section button {
+  background: #334c63;
+  color: white;
+}
+@media (max-width: 600px) {
+  .mock .palette {
+    grid-template-columns: 1fr;
+  }
+  .mock .wheel {
+    width: min(100%, 220px);
+    margin: auto;
+  }
+}
+.mock #stamps {
+  overflow-wrap: anywhere;
+}
+
+/* 部品見本 */
+.demo {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+}
+.demo .panel {
+  border: 1px solid #627990;
+  border-radius: 18px;
+}
+.demo .actrow {
+  display: block;
+  position: relative;
+  width: min(100%, 220px);
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #1c2b42;
+  margin: 0.6em auto;
+}
+.demo .actrow:after {
+  content: '+';
+  position: absolute;
+  inset: 37%;
+  display: grid;
+  place-items: center;
+  background: #24354a;
+  color: #c8e4e2;
+  border-radius: 50%;
+  pointer-events: none;
+  font-size: 1.4em;
+}
+.demo .actrow button {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+.demo .actrow button:nth-child(1) {
+  clip-path: polygon(50% 49.4%, 0 20%, 0 0, 100% 0, 100% 20%);
+  padding: 0 0 52%;
+  background: #87dbbc;
+  color: #173e34;
+}
+.demo .actrow button:nth-child(2) {
+  clip-path: polygon(50.6% 50.2%, 100% 21%, 100% 100%, 50.6% 100%);
+  padding: 25% 0 0 44%;
+  background: #465f7c;
+  color: #fff;
+}
+.demo .actrow button:nth-child(3) {
+  clip-path: polygon(49.4% 50.2%, 0 21%, 0 100%, 49.4% 100%);
+  padding: 25% 44% 0 0;
+  background: #3a4b62;
+  color: #c4cbd1;
+}
+.demo .actrow button:focus-visible,
+.demo .actrow button:not(:disabled):hover {
+  filter: brightness(1.25);
+  text-decoration: underline;
+}
+.demo summary {
+  border-radius: 12px 2px 2px 12px;
+}
+
+/* 入力・操作部品 */
+:root {
+  --signal: var(--ink);
+  --knob: 2px;
+  --thumb-width: 10px;
+  --rail: 3px;
+  --grip-shadow: 0 0 12px var(--signal);
+  --modal-border: 1px solid var(--signal);
+  --modal-shadow: inset 0 0 20px var(--groove), 0 0 24px #0006;
+  --tool-border: 1px solid currentColor;
+}

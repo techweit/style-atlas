@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Liber Artis｜写本の見開き閲覧室</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="illuminated" data-family="print">
+    <main class="mock">
+      <div class="shell">
+        <header data-atlas-nav class="scene-mast mast">
+          <b>LIBER ARTIS</b><span>SCRIPTORIUM / 写本閲覧室</span>
+        </header>
+        <div class="spread">
+          <div>
+            <h1>Liber<br />Artis</h1>
+            <p>北の修道工房に残された三葉の手稿。章を選び、装飾頭文字と日本語抄訳を見比べます。</p>
+            <label
+              >閲覧する葉
+              <select>
+                <option value="0">第一葉 ／ 夜明け</option>
+                <option value="1">第二葉 ／ 庭</option>
+                <option value="2">第三葉 ／ 星</option>
+              </select></label
+            >
+          </div>
+          <div class="leaf-book">
+            <section data-page="0">
+              <strong class="initial">A</strong>
+              <h2>Aurora</h2>
+              <p>朝の光が硝子を抜けると、金泥の文字の輪郭が浮かび上がる。</p>
+            </section>
+            <section data-page="1" hidden>
+              <strong class="initial">H</strong>
+              <h2>Hortus</h2>
+              <p>薬草の園で、顔料に使う葉を一枚ずつ選び取る。</p>
+            </section>
+            <section data-page="2" hidden>
+              <strong class="initial">S</strong>
+              <h2>Stella</h2>
+              <p>夜になると書記は筆を置き、開いた頁に星の位置を写した。</p>
+            </section>
+          </div>
+        </div>
+        <details class="fold">
+          <summary>所蔵目録　MS 014　／　彩飾写本断簡</summary>
+          <p>
+            羊皮紙、縦 214 × 横 147
+            mm。三葉の綴じ穴と右端の針跡が一致する。第二葉の緑青の下に、書記が鉛筆で引いた細い罫が残る。
+          </p>
+        </details>
+      </div>
+    </main>
+  </body>
+</html>

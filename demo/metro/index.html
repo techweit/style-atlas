@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Platform｜街の案内板</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="metro" data-family="surface">
+    <main class="mock">
+      <div class="mx metro">
+        <header data-atlas-nav class="scene-mast">
+          <b>Platform</b><small>CITY SERVICES</small>
+        </header>
+        <h1>まちの案内</h1>
+        <p>タイルを選んで、今日の情報を表示。</p>
+        <div class="board">
+          <button data-info="calendar"><b>12</b><span>行事</span></button
+          ><button data-info="weather"><b>19°</b><span>天気</span></button
+          ><button data-info="bus"><b>B2</b><span>バス</span></button
+          ><button data-info="library"><b>本</b><span>図書館</span></button>
+        </div>
+        <article aria-live="polite">
+          <h2></h2>
+          <p class="detail"></p>
+        </article>
+      </div>
+    </main>
+  </body>
+</html>

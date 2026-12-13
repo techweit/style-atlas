@@ -1,0 +1,189 @@
+:root {
+  --paper: #d8dfcb;
+  --ink: #323d31;
+  --accent: #466455;
+  --panel: #f3e3c9;
+  --line: #8e927a;
+  --radius: 8px;
+  --font: Georgia, serif;
+}
+
+.mx {
+  position: relative;
+  isolation: isolate;
+  line-height: 1.55;
+  overflow: hidden;
+  font-family: var(--font), sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+.mx * {
+  box-sizing: border-box;
+}
+.mx :is(h1, h2, h3, p, ul, ol, figure, dl, dd) {
+  margin: 0;
+}
+.mx h1,
+.mx h2 {
+  line-height: 1.14;
+}
+.mx h1 {
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  letter-spacing: -0.05em;
+}
+.mx h2 {
+  font-size: clamp(1.15rem, 2.4vw, 1.8rem);
+}
+.mx button,
+.mx input,
+.mx select {
+  font: inherit;
+  color: inherit;
+}
+.mx button,
+.mx select {
+  cursor: pointer;
+}
+.mx button {
+  padding: 0.5em 0.85em;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: var(--radius, 4px);
+}
+.mx :is(button, input, summary, select):focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+.mx svg {
+  display: block;
+  max-width: 100%;
+}
+.mx img {
+  max-width: 100%;
+}
+.mx .small {
+  font-size: 0.8em;
+}
+.mx .kicker {
+  font:
+    700 0.75em/1.4 ui-monospace,
+    monospace;
+  letter-spacing: 0.1em;
+}
+.mx [hidden] {
+  display: none !important;
+}
+.mx > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.mx button:disabled {
+  opacity: 0.5;
+}
+.mx.stitched {
+  padding: clamp(20px, 4vw, 42px);
+  color: #f6ebd5;
+  background-color: #48685b;
+  background-image:
+    repeating-linear-gradient(0deg, transparent 0 3px, #c4d3ae25 3px 4px),
+    repeating-linear-gradient(90deg, transparent 0 3px, #162d272d 3px 4px);
+  & header {
+    letter-spacing: 0.06em;
+  }
+  .patch {
+    margin: 22px auto 4px;
+    max-width: 600px;
+    padding: clamp(20px, 4vw, 40px);
+    background: #f4dfb8;
+    color: #493d30;
+    border: 2px solid #69513a;
+    border-radius: 14px;
+    outline: 2px dashed #8b7054;
+    outline-offset: -9px;
+    box-shadow: 4px 6px #263f3244;
+  }
+  .patch h1 {
+    font:
+      700 clamp(2rem, 5vw, 3.8rem) Georgia,
+      serif;
+    margin: 7px 0;
+  }
+  .patch fieldset {
+    border: 0;
+    border-block: 1px dashed #957a58;
+    padding: 9px 0;
+    margin: 15px 0;
+  }
+  .patch legend {
+    padding-right: 10px;
+  }
+  .patch label {
+    display: block;
+    line-height: 1.85;
+  }
+  .patch label:has(:checked) {
+    color: #65715a;
+    text-decoration: line-through;
+  }
+  .patch input {
+    accent-color: #4b6a55;
+  }
+  .patch output {
+    font-weight: bold;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mx * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+.mock .fold {
+  margin: 24px auto 0;
+  max-width: 100%;
+  font-size: 0.96rem;
+  line-height: 1.8;
+}
+.mock .fold > summary {
+  font-weight: 600;
+}
+.mock .fold p {
+  max-width: 55em;
+}
+
+/* 部品見本 */
+.demo {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+}
+.demo {
+  background-image:
+    repeating-linear-gradient(0deg, transparent 0 3px, #67856c1c 3px 4px),
+    repeating-linear-gradient(90deg, transparent 0 3px, #67856c26 3px 4px);
+}
+.demo .panel,
+.demo dialog,
+.demo button {
+  outline: 1.5px dashed #7f6654;
+  outline-offset: -6px;
+  box-shadow: 2px 3px 2px #4f584437;
+}
+.demo button {
+  background: #e7a779;
+  color: #442e23;
+  border: 1px solid #9e795c;
+}
+.demo summary {
+  text-decoration: underline dashed;
+  text-underline-offset: 6px;
+}
+
+/* 入力・操作部品 */
+:root {
+  --field-edge: 2px dashed var(--ink);
+  --tool-border: 1px dashed currentColor;
+  --modal-border: 2px dashed var(--ink);
+}

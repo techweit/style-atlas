@@ -1,0 +1,243 @@
+:root {
+  --paper: #ebc6b0;
+  --ink: #293440;
+  --accent: #374858;
+  --panel: #fae9d8;
+  --line: #69737a;
+  --radius: 0;
+  --font: Arial, Helvetica, sans-serif;
+}
+body[data-scene='split-screen'] .mx.split-screen {
+  display: flex;
+  flex-direction: column;
+}
+.mx.split-screen .pair {
+  flex: 1;
+}
+
+.mx {
+  position: relative;
+  isolation: isolate;
+  line-height: 1.55;
+  overflow: hidden;
+  font-family: var(--font), sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+.mx * {
+  box-sizing: border-box;
+}
+.mx :is(h1, h2, h3, p, ul, ol, figure, dl, dd) {
+  margin: 0;
+}
+.mx h1,
+.mx h2 {
+  line-height: 1.14;
+}
+.mx h1 {
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  letter-spacing: -0.05em;
+}
+.mx h2 {
+  font-size: clamp(1.15rem, 2.4vw, 1.8rem);
+}
+.mx button,
+.mx input,
+.mx select {
+  font: inherit;
+  color: inherit;
+}
+.mx button,
+.mx select {
+  cursor: pointer;
+}
+.mx button {
+  padding: 0.5em 0.85em;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: var(--radius, 4px);
+}
+.mx :is(button, input, summary, select):focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+.mx svg {
+  display: block;
+  max-width: 100%;
+}
+.mx img {
+  max-width: 100%;
+}
+.mx .small {
+  font-size: 0.8em;
+}
+.mx .kicker {
+  font:
+    700 0.75em/1.4 ui-monospace,
+    monospace;
+  letter-spacing: 0.1em;
+}
+.mx [hidden] {
+  display: none !important;
+}
+.mx > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.mx button:disabled {
+  opacity: 0.5;
+}
+.mx.split-screen {
+  background: #253542;
+  color: #f7e8d4;
+  & header,
+  & footer {
+    padding: 12px clamp(15px, 3vw, 32px);
+  }
+  .pair {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .half {
+    padding: clamp(16px, 3.4vw, 40px);
+    color: #f6e7d4;
+    background: #293b49;
+  }
+  .h1 {
+    color: #35404a;
+    background: #edc7ae;
+  }
+  .half h1 {
+    margin: 7px 0 13px;
+    font-size: clamp(2rem, 4.5vw, 3.9rem);
+  }
+  .light {
+    position: relative;
+    overflow: hidden;
+    height: clamp(95px, 15vw, 166px);
+    margin: 10px 0 16px;
+    background: linear-gradient(0deg, #455c66 0 20%, #637b81 21% 100%);
+  }
+  .light i {
+    position: absolute;
+    width: 22%;
+    height: 63%;
+    bottom: 19%;
+    left: 36%;
+    background: linear-gradient(90deg, #bcc7bd, #eee7d4, #b6c2b7);
+    border-radius: 50% 50% 10% 10%;
+    box-shadow: 5px 3px 8px #223a3d65;
+  }
+  .h1 .light {
+    background: linear-gradient(0deg, #ca8e71 0 20%, #edc8a7 21% 100%);
+  }
+  .h1 .light i {
+    background: linear-gradient(90deg, #f4dabc, #c69c80, #986f60);
+    box-shadow: 28px 2px 5px #8c645d8c;
+  }
+  .half button {
+    color: inherit;
+    background: none;
+    border: 1px solid currentColor;
+    border-radius: 0;
+    margin-top: 12px;
+  }
+  .half button[aria-pressed='true'] {
+    border: 3px double currentColor;
+    font-weight: 800;
+  }
+  & footer {
+    border-top: 1px solid #64717b;
+    font-size: 0.85em;
+  }
+  @media (max-width: 550px) {
+    .pair {
+      grid-template-columns: 1fr;
+    }
+    .half {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      column-gap: 12px;
+      align-items: center;
+    }
+    .half .light {
+      grid-column: 2;
+      grid-row: 1/5;
+      width: 100%;
+      height: 100%;
+    }
+    .half button {
+      justify-self: start;
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mx * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* 部品見本 */
+.demo {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+}
+.demo {
+  background: linear-gradient(90deg, #253441 0 50%, #edc8ae 50%);
+}
+.demo .panel,
+.demo dialog,
+.demo details {
+  border: 0;
+  border-left: 9px solid #536877;
+  background: #ffead7;
+  color: #293440;
+}
+.demo button {
+  border: 0;
+  border-left: 6px solid #c9866d;
+  background: #2f4250;
+  color: white;
+}
+.demo h1 {
+  background: #293745;
+  color: #ffe6cf;
+  padding: 0.2em 0.35em;
+  display: inline-block;
+}
+.demo h2 {
+  letter-spacing: -0.04em;
+}
+@media (max-width: 650px) {
+  .demo {
+    background: linear-gradient(#253441 0 12rem, #edc8ae 12rem);
+  }
+}
+.demo .intro {
+  background: #253441;
+  color: #fff1df;
+  align-self: stretch;
+  align-content: center;
+}
+.demo .lab {
+  background: #edc8ae;
+}
+.demo .panel:nth-child(even) {
+  background: #293745;
+  color: #fff1df;
+  border-color: #c78c71;
+}
+.demo .panel:nth-child(even) details {
+  background: #fff0df;
+  color: #293440;
+}
+
+/* 入力・操作部品 */
+.mx.split-screen > header.scene-mast {
+  background: #fae9d8;
+  color: #293440;
+}

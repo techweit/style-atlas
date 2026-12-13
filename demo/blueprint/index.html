@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Studio Plan</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="blueprint" data-family="digital">
+    <main class="mock">
+      <header data-atlas-nav class="scene-mast station-head">
+        <b>＋　東設計室</b><span>基本計画　/　平面図</span>
+      </header>
+      <div class="draft">
+        <header>
+          <span class="small">ARCHITECTURAL DRAWING / A–01</span>
+          <h1>Studio Plan</h1>
+        </header>
+        <svg viewBox="0 0 440 225" role="img" aria-label="部屋の平面図">
+          <g transform="translate(50 35)">
+            <rect id="room" fill="none" stroke="#e3f2fc" stroke-width="4" />
+            <g id="furn">
+              <rect x="10" y="10" width="63" height="32" fill="#e2f0ff22" stroke="white" />
+              <circle cx="40" cy="52" r="8" fill="none" stroke="white" />
+              <text x="17" y="30" fill="white" font-size="9">DESK</text>
+            </g>
+            <path id="widthLine" fill="none" stroke="#bcd8ed" />
+            <text id="dim" fill="#d5eaf7" font-size="11"></text>
+          </g>
+        </svg>
+        <div class="row">
+          <label class="range"
+            >間口（m）
+            <input
+              type="range"
+              aria-label="間口（m）"
+              id="rw"
+              min="3"
+              max="8"
+              step="0.5"
+              value="6" /></label
+          ><label class="range"
+            >奥行（m）
+            <input
+              type="range"
+              aria-label="奥行（m）"
+              id="rh"
+              min="2"
+              max="5"
+              step="0.5"
+              value="4" /></label
+          ><label><input type="checkbox" id="furniture" checked /> 家具</label>
+        </div>
+        <footer><span>DWG A–01</span><b id="area"></b></footer>
+      </div>
+      <section class="presets" data-for="#rw,#rh">
+        <strong>平面案を比較</strong>
+        <div>
+          <button type="button" data-set="4,3">A　書斎　12 ㎡</button
+          ><button type="button" data-set="6,4">B　制作室　24 ㎡</button
+          ><button type="button" data-set="8,5">C　展示室　40 ㎡</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

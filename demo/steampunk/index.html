@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aether Works｜飛行船の機関室</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="steampunk" data-family="digital">
+    <main class="mock">
+      <header data-atlas-nav class="scene-mast maker">
+        <b>AETHER WORKS</b><span>飛行船整備局</span>
+      </header>
+      <section class="engine">
+        <header class="plate">
+          <small>ENGINE TELEGRAPH</small>
+          <h1>飛行船の機関室</h1>
+          <p>主蒸気弁を開き、圧力計と動輪の回転を確かめてください。</p>
+        </header>
+        <div class="machines">
+          <figure>
+            <svg viewBox="-106 -106 212 212" aria-label="蒸気圧力計">
+              <circle r="99" fill="#b99a65" stroke="#695232" stroke-width="5" />
+              <circle r="90" fill="#f0e2bf" stroke="#4c3c2c" stroke-width="3" />
+              <g fill="none" stroke="#483e30" stroke-width="2">
+                <path transform="rotate(-120)" d="M0 -84v13" />
+                <path transform="rotate(-112)" d="M0 -84v6" />
+                <path transform="rotate(-104)" d="M0 -84v6" />
+                <path transform="rotate(-96)" d="M0 -84v6" />
+                <path transform="rotate(-88)" d="M0 -84v6" />
+                <path transform="rotate(-80)" d="M0 -84v13" />
+                <path transform="rotate(-72)" d="M0 -84v6" />
+                <path transform="rotate(-64)" d="M0 -84v6" />
+                <path transform="rotate(-56)" d="M0 -84v6" />
+                <path transform="rotate(-48)" d="M0 -84v6" />
+                <path transform="rotate(-40)" d="M0 -84v13" />
+                <path transform="rotate(-32)" d="M0 -84v6" />
+                <path transform="rotate(-24)" d="M0 -84v6" />
+                <path transform="rotate(-16)" d="M0 -84v6" />
+                <path transform="rotate(-8)" d="M0 -84v6" />
+                <path transform="rotate(0)" d="M0 -84v13" />
+                <path transform="rotate(8)" d="M0 -84v6" />
+                <path transform="rotate(16)" d="M0 -84v6" />
+                <path transform="rotate(24)" d="M0 -84v6" />
+                <path transform="rotate(32)" d="M0 -84v6" />
+                <path transform="rotate(40)" d="M0 -84v13" />
+                <path transform="rotate(48)" d="M0 -84v6" />
+                <path transform="rotate(56)" d="M0 -84v6" />
+                <path transform="rotate(64)" d="M0 -84v6" />
+                <path transform="rotate(72)" d="M0 -84v6" />
+                <path transform="rotate(80)" d="M0 -84v13" />
+                <path transform="rotate(88)" d="M0 -84v6" />
+                <path transform="rotate(96)" d="M0 -84v6" />
+                <path transform="rotate(104)" d="M0 -84v6" />
+                <path transform="rotate(112)" d="M0 -84v6" />
+                <path transform="rotate(120)" d="M0 -84v13" />
+              </g>
+              <g fill="#433626" text-anchor="middle" font-size="13">
+                <text x="-53.6935750346352" y="34.999999999999986">0</text>
+                <text x="-61.058080686756895" y="-6.766187015349686">1</text>
+                <text x="-39.85283180056543" y="-43.494755473376635">2</text>
+                <text x="0" y="-58">3</text>
+                <text x="39.85283180056543" y="-43.494755473376635">4</text>
+                <text x="61.058080686756895" y="-6.766187015349686">5</text>
+                <text x="53.6935750346352" y="34.999999999999986">6</text>
+              </g>
+              <g class="needle"><path d="M-5 12 0 -75 5 12Z" fill="#943f2b" /></g>
+              <circle r="8" fill="#4a392b" />
+              <text y="58" text-anchor="middle" font-size="12" fill="#4d3829">PRESSURE · bar</text>
+            </svg>
+            <figcaption>蒸気圧 <output id="pressure">0.0 bar</output></figcaption>
+          </figure>
+          <div class="pipe" aria-hidden="true"></div>
+          <figure>
+            <svg viewBox="-80 -80 160 160" aria-label="機関の動輪">
+              <circle r="74" fill="#19261f" stroke="#b1935b" stroke-width="4" />
+              <g class="wheel" stroke="#bfa064" stroke-width="8">
+                <circle r="54" fill="#26362f" />
+                <path d="M0 -14V-54" transform="rotate(0)" />
+                <path d="M0 -14V-54" transform="rotate(45)" />
+                <path d="M0 -14V-54" transform="rotate(90)" />
+                <path d="M0 -14V-54" transform="rotate(135)" />
+                <path d="M0 -14V-54" transform="rotate(180)" />
+                <path d="M0 -14V-54" transform="rotate(225)" />
+                <path d="M0 -14V-54" transform="rotate(270)" />
+                <path d="M0 -14V-54" transform="rotate(315)" />
+                <circle r="13" fill="#675034" />
+                <circle cx="0" cy="-54" r="4" fill="#e9d9a4" stroke="none" />
+              </g>
+            </svg>
+            <figcaption>動輪 <output id="rpm">0 rpm</output></figcaption>
+          </figure>
+        </div>
+        <div class="console">
+          <label for="valve">主蒸気弁 <output id="opening">0%</output></label
+          ><input id="valve" type="range" min="0" max="100" step="5" value="0" /><button
+            type="button"
+            id="shut"
+          >
+            弁を閉じる
+          </button>
+        </div>
+      </section>
+      <section class="presets" data-for="#valve">
+        <strong>機関伝令　／　巡航試験</strong>
+        <div>
+          <button type="button" data-set="0">停泊</button
+          ><button type="button" data-set="20">微速</button
+          ><button type="button" data-set="55">巡航</button
+          ><button type="button" data-set="100">全速</button>
+        </div>
+      </section>
+      <details class="fold">
+        <summary>第七便　機関日誌　／　北埠頭発、浮島行</summary>
+        <p>
+          午前六時、桟橋の霧が晴れる。伝令器が微速を告げ、船尾の動輪がひと巡りした。六時二十分、雲海の上で巡航へ。機関士エリス、圧力
+          3.3 bar、毎分 66 回転を記録。
+        </p>
+      </details>
+    </main>
+  </body>
+</html>

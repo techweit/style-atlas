@@ -1,0 +1,229 @@
+:where(:root) {
+  --paper: #fff;
+  --panel: #fafafa;
+  --line: #b1b1b1;
+  --ink: #222;
+  --accent: #2947ac;
+  --font: system-ui, sans-serif;
+  --radius: 4px;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  font-family: var(--font, system-ui);
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.55;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  display: flow-root;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+button,
+select,
+summary {
+  cursor: pointer;
+}
+button {
+  color: inherit;
+}
+img,
+svg,
+canvas {
+  max-width: 100%;
+}
+img {
+  height: auto;
+}
+:focus-visible {
+  outline: 3px solid #337bee;
+  outline-offset: 3px;
+}
+.mock {
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+  display: flow-root;
+}
+.mock [hidden],
+[hidden] {
+  display: none !important;
+}
+.atlas-kit {
+  clear: both;
+  position: relative;
+  isolation: isolate;
+  margin: 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+  background: var(--paper);
+  font: 16px/1.55 var(--font);
+  padding: 12px clamp(16px, 4vw, 52px);
+}
+.atlas-kit > summary {
+  font-weight: 700;
+  padding: 8px 0;
+}
+.atlas-kit .kit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr));
+  gap: 16px;
+  margin: 14px 0;
+}
+.atlas-kit .panel {
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: var(--radius);
+}
+.atlas-kit .panel h2 {
+  font-size: 1rem;
+  margin: 0 0 12px;
+}
+.atlas-kit label {
+  display: block;
+  margin: 8px 0;
+}
+.atlas-kit input:not([type='checkbox']),
+.atlas-kit select {
+  max-width: 100%;
+  width: 100%;
+  display: block;
+  margin: 5px 0;
+  padding: 6px;
+  background: var(--panel);
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+.atlas-kit button {
+  padding: 7px 12px;
+  background: var(--panel);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  margin: 3px;
+}
+.atlas-kit button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.atlas-kit output {
+  display: block;
+  overflow-wrap: anywhere;
+}
+.atlas-kit .type-sample {
+  font-size: 26px;
+  margin: 0.3em 0;
+  overflow-wrap: anywhere;
+}
+.atlas-kit dialog {
+  padding: 22px;
+  max-width: min(420px, 90%);
+  border: 2px solid var(--line);
+  color: var(--ink);
+  background: var(--panel);
+  border-radius: var(--radius);
+}
+.atlas-kit dialog::backdrop {
+  background: #1119;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+select option {
+  background: var(--panel);
+  color: var(--ink);
+}
+
+/* The fictional site owns the remaining viewport, including its colophon. */
+body[data-scene] {
+  display: flex;
+  flex-direction: column;
+  min-block-size: 100vh;
+  min-block-size: 100dvh;
+}
+body > atlas-navigation,
+.site-colophon {
+  flex: none;
+}
+:where(body > main) {
+  flex: 1 0 auto;
+  min-inline-size: 0;
+}
+body > main.mock {
+  flex: 1 0 auto;
+  min-inline-size: 0;
+}
+body[data-family='surface'] > main.mock {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+.site-colophon .atlas-kit {
+  padding-block: 0;
+}
+.site-colophon .atlas-kit > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 54px;
+  padding-block: 10px;
+  list-style: none;
+}
+.site-colophon .atlas-kit > summary::-webkit-details-marker {
+  display: none;
+}
+.imprint {
+  overflow-wrap: anywhere;
+  line-height: 1.2;
+}
+.kit-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55em;
+  white-space: nowrap;
+  font-size: 0.85em;
+}
+.kit-toggle::after {
+  content: '＋';
+}
+.atlas-kit[open] > summary .kit-toggle::after {
+  content: '−';
+}
+body[data-family='print'] .site-colophon {
+  border-top: 3px double var(--ink);
+}
+body[data-family='print'] .imprint {
+  font-size: 1.25rem;
+}
+body[data-family='digital'] .site-colophon {
+  border-top: 2px solid var(--line);
+}
+body[data-family='digital'] .imprint::before {
+  content: '▸ ';
+  color: var(--ink);
+}
+body[data-family='surface'] .site-colophon .kit-toggle {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 0.3em 0.85em;
+  background: var(--panel);
+  color: var(--ink);
+}

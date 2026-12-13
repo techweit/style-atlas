@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Worktable｜展示会制作ボード</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="kanban" data-family="surface">
+    <main class="mock">
+      <div class="mx kanban">
+        <header data-atlas-nav class="scene-mast"><b>▦ Worktable</b><small>ART TEAM</small></header>
+        <div class="boardhead">
+          <h1>秋の展示制作</h1>
+          <p class="milestone">10.18 搬入　／　10.19 — 11.03<br />南棟ギャラリー</p>
+          <form>
+            <label for="mx-task">新しいタスク</label
+            ><input id="mx-task" maxlength="60" required placeholder="例：会場図を作成" /><button>
+              追加
+            </button>
+          </form>
+        </div>
+        <div class="lanes">
+          <section data-lane="0">
+            <h2>準備中 <small>0</small></h2>
+            <ul></ul>
+          </section>
+          <section data-lane="1">
+            <h2>進行中 <small>0</small></h2>
+            <ul></ul>
+          </section>
+          <section data-lane="2">
+            <h2>完了 <small>0</small></h2>
+            <ul></ul>
+          </section>
+        </div>
+        <p class="notice small" aria-live="polite"></p>
+      </div>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tape Deck</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="vhs" data-family="digital">
+    <main class="mock">
+      <header data-atlas-nav class="scene-mast station-head">
+        <b>▶ HARBOR VIDEO</b><span>HOME MOVIES　/　VHS</span>
+      </header>
+      <div class="crt">
+        <div class="tapeSky"></div>
+        <div class="mount"></div>
+        <div class="tapeLines"></div>
+        <header><b id="mode">PAUSE Ⅱ</b><span>SP</span></header>
+        <h1 id="shot">COAST / 01</h1>
+        <footer id="time">00:00:00</footer>
+      </div>
+      <div class="transport">
+        <div class="row">
+          <button id="rew" aria-label="最初に巻き戻す">◀◀</button><button id="toggle">▶ 再生</button
+          ><button id="ff">+10秒</button>
+        </div>
+        <label class="range"
+          >テープ位置
+          <input type="range" aria-label="テープ位置" id="seek" min="0" max="90" step="1" value="0"
+        /></label>
+        <p id="chapter">海岸線</p>
+      </div>
+      <section class="presets" data-for="#seek">
+        <strong>INDEX　/　海辺の夏</strong>
+        <div>
+          <button type="button" data-set="0">00:00　海岸線</button
+          ><button type="button" data-set="30">00:30　港の灯り</button
+          ><button type="button" data-set="60">01:00　夜の稜線</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

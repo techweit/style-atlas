@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FM Receiver</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="phosphor" data-family="digital">
+    <main class="mock">
+      <header data-atlas-nav class="scene-mast station-head">
+        <b>V / A</b><span>RECEIVER SERIES　03</span>
+        <h1 class="scene-heading">FM Receiver</h1>
+      </header>
+      <div class="receiver">
+        <div class="row"><b>VECTOR AUDIO</b><span class="small">FM STEREO RECEIVER</span></div>
+        <div class="glass">
+          <span>FREQUENCY / MHz</span><output id="freq">89.7</output><b id="station"></b>
+          <div id="signal"></div>
+        </div>
+        <div class="tuner">
+          <label class="range"
+            >選局
+            <input
+              type="range"
+              aria-label="選局"
+              id="dial"
+              min="760"
+              max="950"
+              step="1"
+              value="897"
+          /></label>
+          <div class="row">
+            <button type="button" data-choice="0">80.0</button
+            ><button type="button" data-choice="1">82.5</button
+            ><button type="button" data-choice="2">89.7</button
+            ><button type="button" data-choice="3">92.3</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

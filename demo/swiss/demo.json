@@ -1,0 +1,15 @@
+{
+  "name": "Swiss International",
+  "nameJa": "スイス・インターナショナル",
+  "category": "タイポグラフィ",
+  "description": "明確なグリッドと左揃えで情報を整理。大きく組んだサンセリフと斜めの図形が、非対称な紙面に緊張感を生みます。",
+  "tags": ["グリッド", "左揃え", "サンセリフ", "スイス"],
+  "order": 10,
+  "aliases": ["スイスインターナショナル", "スイス国際様式", "International Typographic Style"],
+  "references": [
+    {
+      "label": "スイス国立図書館「The International style」",
+      "url": "https://www.nb.admin.ch/en/the-international-style-1950-1970"
+    }
+  ]
+}

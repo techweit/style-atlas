@@ -1,0 +1,267 @@
+:root {
+  --paper: #078780;
+  --ink: #131313;
+  --accent: #102c88;
+  --panel: #c4c3bb;
+  --line: #63645f;
+  --radius: 0px;
+  --font: Arial, Helvetica, sans-serif;
+}
+body[data-scene='desktop-95'] .mock {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.mock {
+  box-sizing: border-box;
+  position: relative;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1rem/1.5 var(--font);
+  min-width: 0;
+  padding: clamp(16px, 4vw, 52px);
+  isolation: isolate;
+}
+.mock * {
+  box-sizing: border-box;
+}
+.mock h1,
+.mock h2,
+.mock h3,
+.mock p,
+.mock figure {
+  margin: 0;
+}
+.mock h1 {
+  font-size: clamp(1.7rem, 5vw, 3.7rem);
+  line-height: 1.03;
+  letter-spacing: -0.045em;
+}
+.mock h2 {
+  font-size: clamp(1.28rem, 3.1vw, 2.1rem);
+  line-height: 1.16;
+}
+.mock button,
+.mock input,
+.mock select,
+.mock textarea {
+  font: inherit;
+  color: inherit;
+  max-width: 100%;
+}
+.mock button {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 0.5em 0.85em;
+  cursor: pointer;
+}
+.mock button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.mock :focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
+}
+.mock .row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+.mock .small {
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+}
+.mock svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.mock .range {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+.mock input[type='range'] {
+  accent-color: var(--accent);
+  min-width: 75px;
+}
+.mock .reading {
+  font-variant-numeric: tabular-nums;
+}
+.mock output {
+  overflow-wrap: anywhere;
+}
+.mock button[aria-pressed='true'] {
+  font-weight: bold;
+}
+.mock pre {
+  max-width: 100%;
+  overflow: auto;
+  margin: 0;
+}
+.mock .row > * {
+  min-width: 0;
+}
+@media (max-width: 520px) {
+  .mock {
+    padding: 16px;
+  }
+  .mock button {
+    padding: 0.45em 0.65em;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mock * {
+    animation-duration: 0s !important;
+    transition-duration: 0s !important;
+  }
+}
+.mock {
+  padding: 0 !important;
+}
+.mock .desk {
+  background: #14837f;
+  min-height: 420px;
+  padding: 25px 12px 55px;
+  position: relative;
+  color: #151515;
+}
+.mock .sys {
+  margin: auto;
+  max-width: 430px;
+  border: 3px outset #e9e9e4;
+  background: #c4c4bd;
+  padding: 4px 10px 13px;
+  box-shadow: 3px 3px #323b3b;
+}
+.mock .sys header {
+  background: #152d83;
+  color: white;
+  padding: 3px 6px;
+  margin: 0 -6px;
+}
+.mock .tabs {
+  display: flex;
+  margin: 12px 0 4px;
+}
+.mock .sys button,
+.mock .desk footer b {
+  border: 2px outset #ecece8;
+  background: #c4c4bd;
+  border-radius: 0;
+  color: #151515;
+}
+.mock .sys .tabs button[aria-pressed='true'] {
+  background: #e5e5df;
+}
+.mock .sys label {
+  display: block;
+  margin: 8px 0;
+}
+.mock .sys select,
+.mock .sys input {
+  background: white;
+  color: #111;
+}
+.mock .monitor {
+  width: 170px;
+  height: 110px;
+  margin: 15px auto;
+  border: 10px outset #898b89;
+  background: #565a58;
+  box-shadow: 0 6px #b0b2ac;
+}
+.mock .monitor div {
+  height: 100%;
+}
+.mock .desk footer {
+  background: #c4c4bd;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 3px;
+  display: flex;
+  gap: 14px;
+  border-top: 2px solid white;
+}
+.mock .desk footer b {
+  padding: 0 9px;
+}
+.mock .swatches {
+  display: flex;
+  margin: 10px 0;
+  gap: 4px;
+}
+.mock .swatches button {
+  width: 28px;
+  height: 26px;
+  padding: 0;
+  border: 2px inset #ccc;
+}
+
+/* 部品見本 */
+.demo {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+}
+.demo .panel,
+.demo dialog {
+  border: 2px outset #ededdf;
+}
+.demo button {
+  border: 3px outset #f1f0e6;
+  background: #c4c3bb;
+  color: #121212;
+  box-shadow: none;
+}
+.demo button:active {
+  border-style: inset;
+}
+.demo input,
+.demo select {
+  border: 2px inset #f1f0e6;
+}
+.demo .panel h2 {
+  background: #102c88;
+  color: white;
+  padding: 0.25em 0.5em;
+}
+
+/* 入力・操作部品 */
+:root {
+  --knob: 0;
+  --thumb-width: 14px;
+  --rail: 8px;
+  --check-shape: 0;
+  --edge: 2px solid var(--ink);
+  --modal-border: 3px solid var(--ink);
+  --modal-shadow: 6px 6px var(--ink);
+  --tool-border: 1px solid currentColor;
+  --foot: var(--panel);
+  --field-face: #fff;
+  --tool-face: #c4c3bb;
+  --tool-shadow: inset 1px 1px white, inset -2px -2px #444;
+  --field-shadow: inset 2px 2px #666;
+  --grip-shadow: inset 2px 2px #fff, inset -2px -2px #555;
+  --grip: #c0c0c0;
+  --signal: #102c88;
+}
+body[data-scene='desktop-95'] .mock {
+  grid-template-rows: auto 1fr;
+}
+main.mock .station-head {
+  color: #131313;
+  background: #c4c3bb;
+  margin: 0;
+  padding: 6px 12px;
+  border-bottom: 2px outset #ddd;
+}
+.mock .desk {
+  min-height: 70vh;
+}

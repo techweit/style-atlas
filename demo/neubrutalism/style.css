@@ -1,0 +1,229 @@
+:root {
+  --paper: #ffdf39;
+  --ink: #191919;
+  --accent: #ed67a3;
+  --panel: #fff7d9;
+  --line: #151515;
+  --radius: 0;
+  --font: Arial, Helvetica, sans-serif;
+}
+body[data-scene='neubrutalism'] .site-colophon .kit-toggle {
+  border: 2px solid;
+  box-shadow: 3px 3px currentColor;
+}
+
+.mx {
+  position: relative;
+  isolation: isolate;
+  line-height: 1.55;
+  overflow: hidden;
+  font-family: var(--font), sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+.mx * {
+  box-sizing: border-box;
+}
+.mx :is(h1, h2, h3, p, ul, ol, figure, dl, dd) {
+  margin: 0;
+}
+.mx h1,
+.mx h2 {
+  line-height: 1.14;
+}
+.mx h1 {
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  letter-spacing: -0.05em;
+}
+.mx h2 {
+  font-size: clamp(1.15rem, 2.4vw, 1.8rem);
+}
+.mx button,
+.mx input,
+.mx select {
+  font: inherit;
+  color: inherit;
+}
+.mx button,
+.mx select {
+  cursor: pointer;
+}
+.mx button {
+  padding: 0.5em 0.85em;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: var(--radius, 4px);
+}
+.mx :is(button, input, summary, select):focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+.mx svg {
+  display: block;
+  max-width: 100%;
+}
+.mx img {
+  max-width: 100%;
+}
+.mx .small {
+  font-size: 0.8em;
+}
+.mx .kicker {
+  font:
+    700 0.75em/1.4 ui-monospace,
+    monospace;
+  letter-spacing: 0.1em;
+}
+.mx [hidden] {
+  display: none !important;
+}
+.mx > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.mx button:disabled {
+  opacity: 0.5;
+}
+.mx.neubrutalism {
+  padding: clamp(16px, 4vw, 42px);
+  background: #ffdc38;
+  color: #161615;
+  font-weight: 700;
+  & header {
+    border-block: 4px solid #161615;
+    padding: 10px 0;
+    font-weight: 900;
+  }
+  .cart {
+    background: #fff4d5;
+    border: 2px solid;
+    padding: 4px 10px;
+  }
+  .market {
+    display: grid;
+    grid-template-columns: 0.9fr 1fr;
+    align-items: center;
+    gap: clamp(20px, 5vw, 65px);
+    margin: 32px 0 12px;
+  }
+  .sticker {
+    color: #ff83ac;
+    filter: drop-shadow(8px 8px #181818);
+    transform: rotate(-9deg);
+  }
+  .sticker svg {
+    width: min(90%, 310px);
+    margin: auto;
+  }
+  & h1 {
+    font-weight: 950;
+    margin: 6px 0 12px;
+  }
+  & form {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    align-items: end;
+    margin: 15px 0;
+  }
+  & select {
+    display: block;
+    border: 2px solid #171717;
+    padding: 6px;
+    background: #fff8de;
+  }
+  & button {
+    border: 3px solid #171717;
+    background: #ff8bb4;
+    box-shadow: 4px 5px #171717;
+    border-radius: 0;
+    font-weight: 900;
+  }
+  & button:active {
+    transform: translate(3px, 3px);
+    box-shadow: 1px 2px #171717;
+  }
+  .note {
+    min-height: 1.5em;
+  }
+  @media (max-width: 600px) {
+    .market {
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+    .sticker svg {
+      max-width: 145px;
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mx * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+.mx.neubrutalism dialog ul {
+  padding: 1.3em 0;
+  list-style: none;
+}
+.mx.neubrutalism dialog p {
+  font-weight: bold;
+  font-size: 1.4em;
+  margin-bottom: 1em;
+}
+.mx.neubrutalism dialog button {
+  margin-bottom: 8px;
+}
+
+/* 部品見本 */
+.demo {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+}
+.demo .panel,
+.demo details,
+.demo dialog {
+  border: 3px solid #141414;
+  box-shadow: 7px 7px 0 #141414;
+  border-radius: 0;
+}
+.demo button {
+  border: 3px solid #161616;
+  background: #ff87b5;
+  color: #151515;
+  box-shadow: 4px 4px #151515;
+  font-weight: 900;
+}
+.demo button:active {
+  transform: translate(4px, 4px);
+  box-shadow: none;
+}
+.demo h1,
+.demo h2 {
+  font-weight: 950;
+  letter-spacing: -0.05em;
+}
+
+/* 入力・操作部品 */
+:root {
+  --field-edge: 2px solid var(--ink);
+  --tool-border: 2px solid currentColor;
+  --modal-border: 3px solid var(--ink);
+  --modal-shadow: 8px 8px var(--ink);
+  --tool-shadow: 3px 3px currentColor;
+  --field-shadow: 3px 3px var(--ink);
+  --grip: var(--accent);
+  --edge: 2px solid var(--ink);
+  --grip-shadow: 3px 3px var(--ink);
+  --rail: 8px;
+}
+.mx.neubrutalism form label {
+  display: grid;
+  gap: 0.45em;
+}
+.mx.neubrutalism form label select {
+  width: 100%;
+}

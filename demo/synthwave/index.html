@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Night Drive Sequencer</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="synthwave" data-family="digital">
+    <main class="mock">
+      <header data-atlas-nav class="scene-mast station-head">
+        <b>◈ NEON FM</b><span>RHYTHM LAB / 08</span>
+      </header>
+      <div class="night">
+        <div class="sun"></div>
+        <div class="skyline"></div>
+        <div>
+          <span class="small">MIDNIGHT RHYTHM STUDIO</span>
+          <h1>NIGHT DRIVE</h1>
+        </div>
+      </div>
+      <section class="seq">
+        <div class="row">
+          <h2>Step sequencer</h2>
+          <output id="pos" aria-live="off">停止</output>
+        </div>
+        <p>マスを切り替えて8ステップのリズムを作る。</p>
+        <div id="steps"></div>
+        <div class="row">
+          <button id="play">再生</button
+          ><label class="range"
+            >テンポ
+            <input
+              type="range"
+              aria-label="テンポ"
+              id="bpm"
+              min="70"
+              max="160"
+              step="1"
+              value="104" /></label
+          ><output id="rate">104 BPM</output>
+        </div>
+      </section>
+      <section class="presets" data-for="#bpm">
+        <strong>PATTERNS</strong>
+        <div>
+          <button type="button" data-set="86">Sunset　86</button
+          ><button type="button" data-set="112">Drive　112</button
+          ><button type="button" data-set="142">Tunnel　142</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

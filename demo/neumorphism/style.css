@@ -1,0 +1,187 @@
+:root {
+  --paper: #dce2e7;
+  --ink: #354453;
+  --accent: #485f71;
+  --panel: #dce2e7;
+  --line: #8795a0;
+  --radius: 22px;
+  --font: Arial, Helvetica, sans-serif;
+}
+
+.mx {
+  position: relative;
+  isolation: isolate;
+  line-height: 1.55;
+  overflow: hidden;
+  font-family: var(--font), sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+.mx * {
+  box-sizing: border-box;
+}
+.mx :is(h1, h2, h3, p, ul, ol, figure, dl, dd) {
+  margin: 0;
+}
+.mx h1,
+.mx h2 {
+  line-height: 1.14;
+}
+.mx h1 {
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  letter-spacing: -0.05em;
+}
+.mx h2 {
+  font-size: clamp(1.15rem, 2.4vw, 1.8rem);
+}
+.mx button,
+.mx input,
+.mx select {
+  font: inherit;
+  color: inherit;
+}
+.mx button,
+.mx select {
+  cursor: pointer;
+}
+.mx button {
+  padding: 0.5em 0.85em;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: var(--radius, 4px);
+}
+.mx :is(button, input, summary, select):focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+.mx svg {
+  display: block;
+  max-width: 100%;
+}
+.mx img {
+  max-width: 100%;
+}
+.mx .small {
+  font-size: 0.8em;
+}
+.mx .kicker {
+  font:
+    700 0.75em/1.4 ui-monospace,
+    monospace;
+  letter-spacing: 0.1em;
+}
+.mx [hidden] {
+  display: none !important;
+}
+.mx > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.mx button:disabled {
+  opacity: 0.5;
+}
+.mx.neumorphism {
+  padding: clamp(18px, 4vw, 42px);
+  background: #dce2e7;
+  color: #354653;
+  .breath {
+    display: grid;
+    justify-items: center;
+    text-align: center;
+    gap: 14px;
+    padding: 25px 0;
+  }
+  .orb {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #dce2e7;
+    box-shadow:
+      -9px -9px 18px #fff9,
+      9px 9px 18px #8392a475;
+    transition: transform var(--phase, 4s) ease-in-out;
+  }
+  .orb.in {
+    transform: scale(1.13);
+  }
+  & h1 {
+    font-size: 2rem;
+    margin-top: 15px;
+  }
+  & button,
+  & select {
+    border: 0;
+    border-radius: 30px;
+    background: #dce2e7;
+    padding: 8px 16px;
+    box-shadow:
+      -4px -4px 8px #fff9,
+      4px 4px 8px #8392a46a;
+  }
+  & button:active {
+    box-shadow:
+      inset 2px 2px 5px #8392a464,
+      inset -2px -2px 5px #fffa;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mx * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+.mock .fold {
+  margin: 24px auto 0;
+  max-width: 100%;
+  font-size: 0.96rem;
+  line-height: 1.8;
+}
+.mock .fold > summary {
+  font-weight: 600;
+}
+.mock .fold p {
+  max-width: 55em;
+}
+
+/* 部品見本 */
+.demo {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+}
+.demo .panel,
+.demo button,
+.demo dialog,
+.demo details {
+  background: #dce2e7;
+  color: #354453;
+  border: 0;
+  border-radius: 22px;
+  box-shadow:
+    -5px -5px 12px #fff9,
+    6px 6px 13px #84909c65;
+}
+.demo button:active,
+.demo input:not([type='checkbox']),
+.demo details[open] {
+  box-shadow:
+    inset 3px 3px 6px #86929e70,
+    inset -3px -3px 6px #fffc;
+}
+
+/* 入力・操作部品 */
+:root {
+  --field-shadow: inset 3px 3px 6px #4c354627, inset -3px -3px 6px #fff9;
+  --field-edge: 1px solid #0002;
+  --tool-border: 1px solid #fff8;
+  --tool-shadow: 3px 5px 9px #4c354622, -3px -3px 8px #fff7;
+  --grip: radial-gradient(circle at 30% 24%, #fff9, transparent 62%), var(--accent);
+  --rail: 10px;
+  --track-shadow: var(--field-shadow);
+  --modal-shadow: inset 4px 6px 10px #fff9, inset -5px -8px 12px #58304533, 0 18px 42px #472b363d;
+  --check-shape: 40%;
+}

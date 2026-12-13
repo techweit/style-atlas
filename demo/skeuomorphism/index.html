@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pocket FM｜卓上シンセラジオ</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="skeuomorphism" data-family="surface">
+    <main class="mock">
+      <div class="mx skeuomorphism">
+        <header data-atlas-nav class="scene-mast">
+          <b>POCKET FM</b><small>卓上シンセラジオ</small>
+          <h1 class="scene-heading">Pocket FM</h1>
+        </header>
+        <div class="radio">
+          <div class="tuner">
+            <output>88.0 MHz</output>
+            <div class="scale"><i></i></div>
+          </div>
+          <div class="controls">
+            <button class="power" aria-pressed="false">電源 入</button>
+            <div class="grille"></div>
+            <label>選局 <input type="range" min="88" max="108" step=".1" value="88" /></label>
+          </div>
+        </div>
+        <p class="station" aria-live="polite">電源オフ</p>
+        <section class="presets" data-for="input[type=range]">
+          <strong>MEMORY　／　登録局</strong>
+          <div>
+            <button type="button" data-set="89.3">1　Harbor 89.3</button
+            ><button type="button" data-set="96.8">2　Lounge 96.8</button
+            ><button type="button" data-set="104.5">3　Pulse 104.5</button>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

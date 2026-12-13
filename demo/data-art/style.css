@@ -1,0 +1,223 @@
+:root {
+  --paper: #f2f3e9;
+  --ink: #233b3b;
+  --accent: #14645c;
+  --panel: #ffffff;
+  --line: #8ba5a1;
+  --radius: 3px;
+  --font: Arial, Helvetica, sans-serif;
+}
+
+.mock {
+  box-sizing: border-box;
+  position: relative;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1rem/1.5 var(--font);
+  min-width: 0;
+  padding: clamp(16px, 4vw, 52px);
+  isolation: isolate;
+}
+.mock * {
+  box-sizing: border-box;
+}
+.mock h1,
+.mock h2,
+.mock h3,
+.mock p,
+.mock figure {
+  margin: 0;
+}
+.mock h1 {
+  font-size: clamp(1.7rem, 5vw, 3.7rem);
+  line-height: 1.03;
+  letter-spacing: -0.045em;
+}
+.mock h2 {
+  font-size: clamp(1.28rem, 3.1vw, 2.1rem);
+  line-height: 1.16;
+}
+.mock button,
+.mock input,
+.mock select,
+.mock textarea {
+  font: inherit;
+  color: inherit;
+  max-width: 100%;
+}
+.mock button {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 0.5em 0.85em;
+  cursor: pointer;
+}
+.mock button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.mock :focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
+}
+.mock .row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+.mock .small {
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+}
+.mock svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.mock .range {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+.mock input[type='range'] {
+  accent-color: var(--accent);
+  min-width: 75px;
+}
+.mock .reading {
+  font-variant-numeric: tabular-nums;
+}
+.mock output {
+  overflow-wrap: anywhere;
+}
+.mock button[aria-pressed='true'] {
+  font-weight: bold;
+}
+.mock pre {
+  max-width: 100%;
+  overflow: auto;
+  margin: 0;
+}
+.mock .row > * {
+  min-width: 0;
+}
+@media (max-width: 520px) {
+  .mock {
+    padding: 16px;
+  }
+  .mock button {
+    padding: 0.45em 0.65em;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mock * {
+    animation-duration: 0s !important;
+    transition-duration: 0s !important;
+  }
+}
+.mock {
+  background: #f2f4e9;
+  color: #1a4341;
+}
+.mock #series {
+  margin: 14px 0;
+}
+.mock #series button {
+  border-radius: 30px;
+  border-color: #6d8c80;
+}
+.mock #series button[aria-pressed='true'] {
+  background: #1b6158;
+  color: white;
+}
+.mock .tidal {
+  margin: 0 0 13px !important;
+  border-block: 1px solid #829c90;
+  padding: 10px 0;
+}
+.mock .tidal figcaption {
+  color: #49675d;
+  font-weight: 600;
+}
+.mock .tidal #chartbars {
+  height: 155px;
+  display: flex;
+  align-items: end;
+  gap: 1%;
+  background: repeating-linear-gradient(to top, #c5d3c9 0 1px, transparent 1px 25%);
+}
+.mock .tidal #chartbars button {
+  padding: 0;
+  min-width: 0;
+  flex: 1;
+  background: #40847b;
+  border: 0;
+  border-radius: 0;
+  transition: height 0.15s;
+}
+.mock .tidal #chartbars button[aria-pressed='true'] {
+  background: #d2a33f;
+}
+.mock .tidal footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8em;
+}
+.mock .tidal .extremes {
+  font-size: 0.91rem;
+  line-height: 1.7;
+  padding: 8px 0;
+  font-variant-numeric: tabular-nums;
+}
+.mock .presets {
+  display: flex;
+  gap: 12px 24px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 24px auto 0;
+  border-top: 1px solid;
+  padding: 16px 0 0;
+  font-size: 0.94rem;
+}
+.mock .presets div {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+.mock .presets button {
+  font: inherit;
+  border: var(--tool-border);
+  border-radius: var(--tool-shape);
+  box-shadow: var(--tool-shadow, none);
+  color: inherit;
+  background: var(--tool-face, transparent);
+  padding: 8px 14px;
+}
+.mock .presets button[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--panel);
+  border-color: var(--ink);
+}
+
+/* 部品見本 */
+.demo {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+}
+.demo .panel {
+  border: 1px solid #aec0b9;
+  border-top: 5px solid #357f76;
+}
+.demo h2,
+.demo output {
+  font-variant-numeric: tabular-nums;
+}
+.demo input[type='range'] {
+  accent-color: #15695f;
+}
+.demo summary {
+  border-left: 5px solid #d7b556;
+  padding-left: 0.6em;
+}

@@ -1,0 +1,222 @@
+:root {
+  --paper: #e1ddc9;
+  --ink: #274c49;
+  --accent: #356e69;
+  --panel: #d5e7d9;
+  --line: #aebdad;
+  --radius: 9px;
+  --font: Georgia, serif;
+}
+
+.mx {
+  position: relative;
+  isolation: isolate;
+  line-height: 1.55;
+  overflow: hidden;
+  font-family: var(--font), sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+.mx * {
+  box-sizing: border-box;
+}
+.mx :is(h1, h2, h3, p, ul, ol, figure, dl, dd) {
+  margin: 0;
+}
+.mx h1,
+.mx h2 {
+  line-height: 1.14;
+}
+.mx h1 {
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  letter-spacing: -0.05em;
+}
+.mx h2 {
+  font-size: clamp(1.15rem, 2.4vw, 1.8rem);
+}
+.mx button,
+.mx input,
+.mx select {
+  font: inherit;
+  color: inherit;
+}
+.mx button,
+.mx select {
+  cursor: pointer;
+}
+.mx button {
+  padding: 0.5em 0.85em;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: var(--radius, 4px);
+}
+.mx :is(button, input, summary, select):focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+.mx svg {
+  display: block;
+  max-width: 100%;
+}
+.mx img {
+  max-width: 100%;
+}
+.mx .small {
+  font-size: 0.8em;
+}
+.mx .kicker {
+  font:
+    700 0.75em/1.4 ui-monospace,
+    monospace;
+  letter-spacing: 0.1em;
+}
+.mx [hidden] {
+  display: none !important;
+}
+.mx > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.mx button:disabled {
+  opacity: 0.5;
+}
+.mx.ceramic {
+  padding: clamp(16px, 4vw, 42px);
+  background: #e9e4cf;
+  color: #294d47;
+  & header {
+    margin-bottom: 18px;
+  }
+  section {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: clamp(16px, 3vw, 35px);
+    align-items: center;
+  }
+  .wall {
+    background: #e8e2ce;
+    padding: 4px;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 3px;
+    overflow: hidden;
+    height: clamp(230px, 34vw, 350px);
+    border: 3px solid #dad5c1;
+  }
+  .wall i {
+    display: block;
+    background: linear-gradient(144deg, #b0cfc0, #8bb3a6 21%, #649587 70%, #59897e);
+    box-shadow:
+      inset 0 2px 2px #dbe8ce,
+      inset -2px -2px 2px #588c7e;
+    border-radius: 3px;
+  }
+  .wall.stagger i:nth-child(12n + 7),
+  .wall.stagger i:nth-child(12n + 8),
+  .wall.stagger i:nth-child(12n + 9),
+  .wall.stagger i:nth-child(12n + 10),
+  .wall.stagger i:nth-child(12n + 11),
+  .wall.stagger i:nth-child(12n + 12) {
+    transform: translateX(-50%);
+  }
+  & h1 {
+    font-family: Georgia, serif;
+    margin: 5px 0 14px;
+  }
+  & button {
+    border: 2px solid #efead7;
+    border-radius: 7px;
+    margin-top: 15px;
+    background: linear-gradient(145deg, #e4f0dd, #a4c8b8);
+    box-shadow:
+      inset 0 2px #fff8,
+      1px 2px 3px #758d7a66;
+  }
+  & button[aria-pressed='true'] {
+    outline: 2px solid #426d5e;
+  }
+  & output {
+    display: block;
+    font-size: 0.85em;
+    margin-top: 12px;
+  }
+  @media (max-width: 590px) {
+    section {
+      grid-template-columns: 1fr;
+    }
+    .wall {
+      height: 165px;
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mx * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+.mock .estimate {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+  border-block: 1px solid;
+  padding: 18px 0;
+  margin-top: 28px;
+}
+.mock .estimate label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.mock .estimate output {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-left: auto;
+}
+.mock .estimate small {
+  flex-basis: 100%;
+}
+
+/* 部品見本 */
+.demo {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+}
+.demo {
+  background-image:
+    linear-gradient(90deg, #798d80 1px, transparent 2px),
+    linear-gradient(#798d80 1px, transparent 2px);
+  background-size: 60px 60px;
+}
+.demo .panel,
+.demo dialog,
+.demo button {
+  background: linear-gradient(145deg, #f0f7e6, #b8d6c9);
+  border: 3px solid #eeead7;
+  box-shadow:
+    inset 0 2px 3px #fff,
+    inset 0 -3px 4px #68978f80,
+    0 2px 2px #858d74;
+  color: #294c46;
+}
+.demo button:active {
+  box-shadow: inset 1px 2px 4px #6d8b79;
+}
+
+/* 入力・操作部品 */
+:root {
+  --field-shadow: inset 3px 3px 6px #4c354627, inset -3px -3px 6px #fff9;
+  --field-edge: 1px solid #0002;
+  --tool-border: 1px solid #fff8;
+  --tool-shadow: 3px 5px 9px #4c354622, -3px -3px 8px #fff7;
+  --grip: radial-gradient(circle at 30% 24%, #fff9, transparent 62%), var(--accent);
+  --rail: 10px;
+  --track-shadow: var(--field-shadow);
+  --modal-shadow: inset 4px 6px 10px #fff9, inset -5px -8px 12px #58304533, 0 18px 42px #472b363d;
+  --check-shape: 40%;
+}

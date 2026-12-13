@@ -1,0 +1,218 @@
+:root {
+  --paper: #e6eee7;
+  --ink: #21382e;
+  --accent: #376956;
+  --panel: #fffef9;
+  --line: #bbcabe;
+  --radius: 13px;
+  --font: Arial, Helvetica, sans-serif;
+}
+
+.mx {
+  position: relative;
+  isolation: isolate;
+  line-height: 1.55;
+  overflow: hidden;
+  font-family: var(--font), sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+.mx * {
+  box-sizing: border-box;
+}
+.mx :is(h1, h2, h3, p, ul, ol, figure, dl, dd) {
+  margin: 0;
+}
+.mx h1,
+.mx h2 {
+  line-height: 1.14;
+}
+.mx h1 {
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  letter-spacing: -0.05em;
+}
+.mx h2 {
+  font-size: clamp(1.15rem, 2.4vw, 1.8rem);
+}
+.mx button,
+.mx input,
+.mx select {
+  font: inherit;
+  color: inherit;
+}
+.mx button,
+.mx select {
+  cursor: pointer;
+}
+.mx button {
+  padding: 0.5em 0.85em;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: var(--radius, 4px);
+}
+.mx :is(button, input, summary, select):focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+.mx svg {
+  display: block;
+  max-width: 100%;
+}
+.mx img {
+  max-width: 100%;
+}
+.mx .small {
+  font-size: 0.8em;
+}
+.mx .kicker {
+  font:
+    700 0.75em/1.4 ui-monospace,
+    monospace;
+  letter-spacing: 0.1em;
+}
+.mx [hidden] {
+  display: none !important;
+}
+.mx > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.mx button:disabled {
+  opacity: 0.5;
+}
+.mx.material {
+  background: #e8f0e8;
+  color: #273e31;
+  padding-bottom: 22px;
+  & header {
+    background: #376b57;
+    color: white;
+    padding: 17px 5%;
+    box-shadow: 0 2px 5px #37564238;
+  }
+  .log {
+    position: relative;
+    max-width: 680px;
+    margin: 20px auto 0;
+    background: #fffef8;
+    border-radius: 18px;
+    padding: clamp(20px, 4vw, 36px) clamp(18px, 3vw, 30px) 68px;
+    box-shadow: 0 2px 6px #3756422e;
+  }
+  .log h1 {
+    font-size: 2rem;
+  }
+  .log ul {
+    padding: 0;
+    list-style: none;
+  }
+  .log li {
+    position: relative;
+    padding: 15px 4px 15px 47px;
+    border-bottom: 1px solid #cbd8cc;
+  }
+  .log li:before {
+    content: '';
+    position: absolute;
+    top: 18px;
+    left: 2px;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #accaaf;
+  }
+  .log li:nth-child(even):before {
+    background: #dfb898;
+  }
+  .log li p {
+    overflow-wrap: anywhere;
+  }
+  .fab {
+    position: absolute;
+    right: 22px;
+    bottom: 12px;
+    border: 0;
+    background: #add5b8;
+    border-radius: 15px;
+    color: #264938;
+    font-size: 22px;
+    box-shadow: 0 4px 8px #35563c40;
+    padding: 8px 16px;
+  }
+  & dialog {
+    max-width: min(92%, 420px);
+    border: 0;
+    border-radius: 23px;
+    background: #f2f7ed;
+    color: #293d30;
+    padding: 24px;
+  }
+  & dialog::backdrop {
+    background: #152a1c66;
+  }
+  & dialog label {
+    display: grid;
+    margin: 12px 0;
+  }
+  & dialog input,
+  & dialog textarea {
+    padding: 6px;
+    font: inherit;
+    border: 1px solid #89a190;
+    min-width: 0;
+  }
+  & dialog button {
+    background: #3c705b;
+    color: white;
+    border: 0;
+    border-radius: 30px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mx * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+.mx.material .log li {
+  overflow-wrap: anywhere;
+}
+.mx.material .log li p {
+  line-height: 1.75;
+}
+
+/* 部品見本 */
+.demo {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+}
+.demo .panel,
+.demo dialog {
+  background: #fffef9;
+  border: 0;
+  box-shadow: 0 2px 6px #1c38232b;
+  border-radius: 13px;
+}
+.demo button {
+  background: #376956;
+  color: white;
+  border: 0;
+  border-radius: 100px;
+  box-shadow: 0 2px 4px #263e3433;
+  transition:
+    box-shadow 0.16s,
+    background 0.16s;
+}
+.demo button:hover {
+  box-shadow: 0 4px 12px #263e3455;
+}
+.demo button:active {
+  background: #284e41;
+  box-shadow: none;
+}
+.demo details {
+  border-bottom: 1px solid #b1c7b8;
+}

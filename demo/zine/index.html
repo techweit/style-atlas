@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Under Copy｜自主出版ZINEの立ち読み</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="zine" data-family="print">
+    <main class="mock">
+      <div class="shell">
+        <header data-atlas-nav class="scene-mast mast">
+          <b>UNDER COPY</b><span>INDEPENDENT PRINT / ISSUE 03</span>
+        </header>
+        <div class="zn">
+          <h1>NOISE<br />WALK</h1>
+          <span>夜の高架下を歩く小冊子</span>
+        </div>
+        <div class="spread">
+          <div>
+            <h2>立ち読み</h2>
+            <p>午前零時の街を録った三枚のフィールドノート。</p>
+            <div class="buttons">
+              <button type="button" data-pick="0" aria-pressed="true">表紙裏</button
+              ><button type="button" data-pick="1" aria-pressed="false">中ページ</button
+              ><button type="button" data-pick="2" aria-pressed="false">裏表紙</button>
+            </div>
+          </div>
+          <div class="scrap">
+            <section data-page="0">
+              <h3>23:48 ／ 発車ベル</h3>
+              <p>最後の列車の音だけが、シャッターの降りた商店街まで遅れて届いた。</p>
+            </section>
+            <section data-page="1" hidden>
+              <h3>00:12 ／ 扉の共鳴</h3>
+              <p>通風口の前で足を止める。閉まった金属の扉が、低い音にあわせて震えている。</p>
+            </section>
+            <section data-page="2" hidden>
+              <h3>00:37 ／ 余韻</h3>
+              <p>橋の下で録音を止めた。静けさだと思っていたものの中に、小さな音がいくつもある。</p>
+            </section>
+          </div>
+        </div>
+        <div class="estimate" data-base="700">
+          <label
+            >第3号を選ぶ
+            <select class="quantity">
+              <option value="1">冊子 1 部</option>
+              <option value="2">冊子 2 部</option>
+            </select></label
+          ><output aria-live="polite"></output
+          ><small>B6 判・中綴じ 28 ページ。初版 120 部。録音地点を収めた折り込み地図付き。</small>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

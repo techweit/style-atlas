@@ -1,0 +1,14 @@
+{
+  "name": "Glassmorphism",
+  "nameJa": "グラスモーフィズム",
+  "category": "マテリアル・質感",
+  "description": "背景の色が透ける半透明の面に、ぼかしと細い光の縁を重ねます。奥の色を残すことで、手前の操作面との距離を伝えます。",
+  "tags": ["半透明", "ぼかし", "重なり"],
+  "order": 20,
+  "references": [
+    {
+      "label": "Nielsen Norman Group「Glassmorphism」",
+      "url": "https://www.nngroup.com/articles/glassmorphism/"
+    }
+  ]
+}

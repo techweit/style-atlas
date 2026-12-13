@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Atlas Text Service</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="teletext" data-family="digital">
+    <main class="mock">
+      <header data-atlas-nav class="scene-mast station-head">
+        <b>▥　TV GUIDE</b><span>CHANNEL　04</span>
+      </header>
+      <div class="broadcast">
+        <header><b id="page">P101</b><span>ATLAS TEXT SERVICE</span><small>文字放送</small></header>
+        <h1>TELETEXT</h1>
+        <article id="news"></article>
+        <nav class="row">
+          <button type="button" data-choice="0">101 案内</button
+          ><button type="button" data-choice="1">103 天気</button
+          ><button type="button" data-choice="2">107 文化</button
+          ><button type="button" data-choice="3">112 交通</button>
+        </nav>
+        <form>
+          <label
+            >ページ番号
+            <input id="num" inputmode="numeric" maxlength="3" size="4" value="101" /></label
+          ><button>表示</button><output id="msg" role="status"></output>
+        </form>
+      </div>
+    </main>
+  </body>
+</html>

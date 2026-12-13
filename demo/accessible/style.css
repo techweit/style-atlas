@@ -1,0 +1,192 @@
+:root {
+  --paper: #141515;
+  --ink: #fff;
+  --accent: #eee85c;
+  --panel: #191b1a;
+  --line: #fff;
+  --radius: 0;
+  --font: Arial, Helvetica, sans-serif;
+}
+
+.mx {
+  position: relative;
+  isolation: isolate;
+  line-height: 1.55;
+  overflow: hidden;
+  font-family: var(--font), sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+.mx * {
+  box-sizing: border-box;
+}
+.mx :is(h1, h2, h3, p, ul, ol, figure, dl, dd) {
+  margin: 0;
+}
+.mx h1,
+.mx h2 {
+  line-height: 1.14;
+}
+.mx h1 {
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  letter-spacing: -0.05em;
+}
+.mx h2 {
+  font-size: clamp(1.15rem, 2.4vw, 1.8rem);
+}
+.mx button,
+.mx input,
+.mx select {
+  font: inherit;
+  color: inherit;
+}
+.mx button,
+.mx select {
+  cursor: pointer;
+}
+.mx button {
+  padding: 0.5em 0.85em;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: var(--radius, 4px);
+}
+.mx :is(button, input, summary, select):focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+.mx svg {
+  display: block;
+  max-width: 100%;
+}
+.mx img {
+  max-width: 100%;
+}
+.mx .small {
+  font-size: 0.8em;
+}
+.mx .kicker {
+  font:
+    700 0.75em/1.4 ui-monospace,
+    monospace;
+  letter-spacing: 0.1em;
+}
+.mx [hidden] {
+  display: none !important;
+}
+.mx > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.mx button:disabled {
+  opacity: 0.5;
+}
+.mx.accessible {
+  --a: #111313;
+  --b: #fff;
+  --hi: #ffed55;
+  background: var(--a);
+  color: var(--b);
+  padding: clamp(18px, 4vw, 45px);
+  &.light {
+    --a: white;
+    --b: #101212;
+    --hi: #003c96;
+  }
+  & > header {
+    border-bottom: 3px solid currentColor;
+    padding-bottom: 12px;
+  }
+  & nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+  }
+  & button {
+    border: 2px solid var(--b);
+    border-radius: 0;
+    background: var(--a);
+    color: var(--b);
+    font-weight: 750;
+    min-height: 44px;
+  }
+  & button[aria-pressed='true'] {
+    background: var(--hi);
+    color: var(--a);
+  }
+  & :focus-visible {
+    outline: 4px solid var(--hi);
+    outline-offset: 4px;
+  }
+  & article {
+    max-width: 40em;
+    border-left: 5px solid var(--hi);
+    padding: 5px clamp(15px, 3vw, 33px);
+    font-size: var(--read, 1.06rem);
+    line-height: 1.85;
+  }
+  & h1 {
+    font-size: 2.2em;
+    margin: 4px 0 16px;
+  }
+  & article p + p {
+    margin-top: 0.95em;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mx * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* 部品見本 */
+.demo {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+}
+.demo .panel,
+.demo details,
+.demo dialog {
+  border: 2px solid white;
+}
+.demo button {
+  border: 2px solid white;
+  background: white;
+  color: #101010;
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.demo :is(button, a, input, summary, select):focus-visible {
+  outline: 4px solid #f8ef52;
+  outline-offset: 4px;
+}
+.demo button:hover {
+  background: #f8ef52;
+  color: #111;
+}
+.demo input,
+.demo select {
+  background: #111;
+  color: white;
+  border: 2px solid white;
+}
+.demo a {
+  color: #fbf089;
+}
+.demo .panel h2 {
+  font-size: 1rem;
+}
+.demo .panel :is(input, button, select, summary) {
+  min-height: 42px;
+}
+.demo input[type='checkbox'] {
+  min-height: 0;
+  width: 20px;
+  height: 20px;
+  vertical-align: middle;
+}

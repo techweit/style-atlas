@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Formwerk｜造形教室の講座案内</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="bauhaus" data-family="print">
+    <main class="mock">
+      <div class="shell">
+        <header data-atlas-nav class="scene-mast mast">
+          <b>FORMWERK</b><span>OFFENE WERKSTATT / 造形教室</span>
+        </header>
+        <div class="spread">
+          <div>
+            <h1>Form<br />Werk.</h1>
+            <p>手を動かし、形と機能の関係を学ぶ。週末の基礎造形コース。</p>
+          </div>
+          <div class="bh-shapes" aria-hidden="true"><i></i><i></i><i></i></div>
+        </div>
+        <h2>制作室を選ぶ</h2>
+        <div class="buttons">
+          <button type="button" data-pick="0" aria-pressed="true">色彩</button
+          ><button type="button" data-pick="1" aria-pressed="false">構成</button
+          ><button type="button" data-pick="2" aria-pressed="false">素材</button>
+        </div>
+        <section data-page="0">
+          <article class="well">
+            <b>土曜 10:00 ／ 90分</b>
+            <h2>色を重ねる</h2>
+            <p>円形の色紙をずらして貼り、隣り合う色の見え方を比べます。</p>
+          </article>
+        </section>
+        <section data-page="1" hidden>
+          <article class="well">
+            <b>土曜 14:00 ／ 120分</b>
+            <h2>力の釣り合い</h2>
+            <p>同じ三角形を回転させ、支持点が一つのモビールを組みます。</p>
+          </article>
+        </section>
+        <section data-page="2" hidden>
+          <article class="well">
+            <b>日曜 11:00 ／ 90分</b>
+            <h2>紙から立体へ</h2>
+            <p>一枚の厚紙に折り線を刻み、自立する構造を探ります。</p>
+          </article>
+        </section>
+        <div class="estimate" data-base="3200,4800,3600">
+          <label
+            >受講人数
+            <select class="quantity">
+              <option value="1">1名</option>
+              <option value="2">2名</option>
+              <option value="3">3名</option>
+            </select></label
+          ><output aria-live="polite"></output
+          ><small
+            >材料費・税込　／　北棟
+            2F　受付は各回15分前から。制作物は当日お持ち帰りいただけます。</small
+          >
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

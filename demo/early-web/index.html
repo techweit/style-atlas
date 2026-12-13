@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Little Homepage</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="early-web" data-family="digital">
+    <main class="mock">
+      <header data-atlas-nav class="scene-mast station-head">
+        <b>☆ Blue Net ☆</b><span>海辺のホームページリング</span>
+      </header>
+      <div class="homepage">
+        <header>
+          ✧　Welcome to my　✧
+          <h1>Sea Glass Homepage</h1>
+        </header>
+        <hr />
+        <nav class="row">
+          <button type="button" data-choice="0">日記</button
+          ><button type="button" data-choice="1">リンク集</button
+          ><button type="button" data-choice="2">ゲストブック</button>
+        </nav>
+        <section id="diary">
+          <h2>海辺の日記</h2>
+          <p>
+            11月3日（晴）　浜辺で水色のガラスをひとつ拾いました。角が丸くて、日に透かすと細かな泡が見えます。机の上の瓶に仲間入り。
+          </p>
+          <p>今日の色　◆　Seafoam Green</p>
+          <hr />
+          <p>
+            10月26日（曇）　古い灯台まで自転車で。帰りに白い貝殻を拾って、小さな額縁を作りました。
+          </p>
+        </section>
+        <section id="links" hidden>
+          <h2>サイト内リンク集</h2>
+          <p><button id="journal">海辺の日記を読む</button></p>
+          <p><button id="guest">訪問の記念にひとこと</button></p>
+        </section>
+        <section id="book" hidden>
+          <h2>Guestbook</h2>
+          <form>
+            <label>ひとこと <input id="hello" maxlength="55" required /></label
+            ><button>記帳</button>
+          </form>
+          <ul id="messages">
+            <li>✎ しおり　／　わたしの町では茶色のガラスが多いです。また来ます！</li>
+            <li>✎ nagi　／　カウンター 1000 番を踏みました☆</li>
+          </ul>
+        </section>
+        <hr />
+        <footer>✦　Since 1997　✦</footer>
+      </div>
+    </main>
+  </body>
+</html>

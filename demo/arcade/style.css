@@ -1,0 +1,221 @@
+:root {
+  --paper: #17102a;
+  --ink: #fff6e6;
+  --accent: #834088;
+  --panel: #2c1948;
+  --line: #b963cf;
+  --radius: 2px;
+  --font: ui-monospace, Menlo, Consolas, monospace;
+}
+body[data-scene='arcade'] .mock {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: center;
+}
+
+.mock {
+  box-sizing: border-box;
+  position: relative;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1rem/1.5 var(--font);
+  min-width: 0;
+  padding: clamp(16px, 4vw, 52px);
+  isolation: isolate;
+}
+.mock * {
+  box-sizing: border-box;
+}
+.mock h1,
+.mock h2,
+.mock h3,
+.mock p,
+.mock figure {
+  margin: 0;
+}
+.mock h1 {
+  font-size: clamp(1.7rem, 5vw, 3.7rem);
+  line-height: 1.03;
+  letter-spacing: -0.045em;
+}
+.mock h2 {
+  font-size: clamp(1.28rem, 3.1vw, 2.1rem);
+  line-height: 1.16;
+}
+.mock button,
+.mock input,
+.mock select,
+.mock textarea {
+  font: inherit;
+  color: inherit;
+  max-width: 100%;
+}
+.mock button {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 0.5em 0.85em;
+  cursor: pointer;
+}
+.mock button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.mock :focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
+}
+.mock .row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+.mock .small {
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+}
+.mock svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.mock .range {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+.mock input[type='range'] {
+  accent-color: var(--accent);
+  min-width: 75px;
+}
+.mock .reading {
+  font-variant-numeric: tabular-nums;
+}
+.mock output {
+  overflow-wrap: anywhere;
+}
+.mock button[aria-pressed='true'] {
+  font-weight: bold;
+}
+.mock pre {
+  max-width: 100%;
+  overflow: auto;
+  margin: 0;
+}
+.mock .row > * {
+  min-width: 0;
+}
+@media (max-width: 520px) {
+  .mock {
+    padding: 16px;
+  }
+  .mock button {
+    padding: 0.45em 0.65em;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mock * {
+    animation-duration: 0s !important;
+    transition-duration: 0s !important;
+  }
+}
+.mock {
+  background: #27162e;
+  color: #ffe7b1;
+}
+.mock .cab {
+  max-width: 530px;
+  padding: 12px;
+  margin: auto;
+  background: #342046;
+  border: 5px solid #a84880;
+  box-shadow: inset 0 0 0 3px #583778;
+}
+.mock .marquee {
+  text-align: center;
+  color: #ffdb66;
+  font: bold italic clamp(22px, 5vw, 44px)/1.4 Arial;
+  text-shadow: 3px 3px #c5468a;
+}
+.mock .marquee b {
+  color: #69cbd7;
+}
+.mock .cab #field {
+  background:
+    radial-gradient(#cfc5ee 1px, transparent 1px) 0 0/29px 31px,
+    #151225;
+  border: 4px inset #604878;
+  padding: 12px;
+  text-align: center;
+}
+.mock .cab header {
+  display: flex;
+  justify-content: space-between;
+  color: #f193b7;
+}
+.mock .cab #targets {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+  margin: 18px 0;
+}
+.mock .cab #targets button {
+  background: #251d38;
+  border: 1px solid #735d89;
+  color: #797085;
+  font-size: 1.45rem;
+}
+.mock .cab #targets button.hot {
+  color: #ffdc61;
+  background: #723766;
+}
+.mock .cab #coin {
+  display: block;
+  margin: 12px auto 2px;
+  border: 2px solid #ffcc69;
+  background: #803e73;
+  box-shadow: 0 3px #1c1121;
+}
+.mock .record {
+  text-align: center;
+  letter-spacing: 0.1em;
+  color: #ffcc75;
+  padding: 8px;
+}
+
+/* 部品見本 */
+.demo {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+}
+.demo .panel {
+  border: 3px double #dc75cd;
+  box-shadow: 0 4px #6f357d;
+}
+.demo h2 {
+  color: #ffcf58;
+  text-shadow: 2px 2px #914d72;
+}
+.demo button {
+  border: 2px solid #ffc982;
+  border-radius: 100px;
+  box-shadow: 0 4px #40294b;
+}
+
+/* 入力・操作部品 */
+:root {
+  --check-shape: 0;
+  --edge: 2px solid var(--ink);
+  --grip: var(--panel);
+  --signal: var(--ink);
+  --knob: 2px;
+  --thumb-width: 10px;
+  --rail: 3px;
+  --grip-shadow: 0 0 12px var(--signal);
+  --modal-border: 1px solid var(--signal);
+  --modal-shadow: inset 0 0 20px var(--groove), 0 0 24px #0006;
+  --tool-border: 1px solid currentColor;
+}

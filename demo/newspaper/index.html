@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>水辺新報｜港町の地域紙</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="newspaper" data-family="print">
+    <main class="mock">
+      <div class="shell">
+        <header data-atlas-nav class="scene-mast mast">
+          <b>水辺新報社</b><span>土曜版 ／ 港町</span>
+        </header>
+        <header class="news">
+          <h1>水 辺 新 報</h1>
+          <small>MINATO LOCAL RECORD</small>
+        </header>
+        <nav aria-label="紙面">
+          <div class="buttons">
+            <button type="button" data-pick="0" aria-pressed="true">一面</button
+            ><button type="button" data-pick="1" aria-pressed="false">文化面</button
+            ><button type="button" data-pick="2" aria-pressed="false">くらし面</button>
+          </div>
+        </nav>
+        <section data-page="0">
+          <h2>渡し船、春の増便へ</h2>
+          <p class="lead">朝の通勤時間に二往復を追加。市場と駅をつなぐ航路が使いやすくなる。</p>
+          <div class="news-cols">
+            <article>
+              <h3>桟橋から</h3>
+              <p>
+                午前七時、桟橋には自転車を押す乗客の列ができた。船頭は係留索を外し、対岸の市場に向かう。
+              </p>
+              <p>
+                市場で青果店を営む坂井さんは「一本逃しても、朝の競りに間に合うようになる」と話す。市は四月から三か月間、乗客の数を調べて秋の運航計画に反映させる。
+              </p>
+            </article>
+            <aside>
+              <h3>運航案内</h3>
+              <p>新ダイヤの初便は七時十分。強風の場合は桟橋の掲示で案内する。</p>
+            </aside>
+          </div>
+        </section>
+        <section data-page="1" hidden>
+          <h2>倉庫の壁に、百年前の港</h2>
+          <p class="lead">写真同好会が古い乾板を焼き直し、港の歴史をたどる展示を開いた。</p>
+          <div class="news-cols">
+            <article>
+              <h3>展示室から</h3>
+              <p>木箱を積んだ小舟の影。現在の埠頭と重ねてみると、石段の形がいまも残っている。</p>
+              <p>
+                同好会は昨年から乾板八十枚を整理し、持ち主の家族に聞き取りを続けてきた。会場では撮影位置に印をつけた港の古地図も配っている。
+              </p>
+            </article>
+            <aside>
+              <h3>開場案内</h3>
+              <p>旧第三倉庫で週末十時から十六時。入場自由。</p>
+            </aside>
+          </div>
+        </section>
+        <section data-page="2" hidden>
+          <h2>朝市に修理の机</h2>
+          <p class="lead">刃物や木の道具を持ち寄る相談所が、土曜日の広場に加わった。</p>
+          <div class="news-cols">
+            <article>
+              <h3>作業台から</h3>
+              <p>最初のお客は取っ手が抜けた古い引き出しを抱えていた。職人は継ぎ目を確かめる。</p>
+              <p>
+                初日は町の指物師が、がたついた椅子の脚に薄板を足した。修理を待つ間に道具の手入れを学べるよう、来月から小さな実演会も開く。
+              </p>
+            </article>
+            <aside>
+              <h3>受付案内</h3>
+              <p>午前九時から正午まで。相談は品物ひとつにつき十五分。</p>
+            </aside>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Channel Offset Mixer</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="glitch" data-family="digital">
+    <main class="mock">
+      <header data-atlas-nav class="scene-mast">
+        <span class="small">RGB CHANNEL PROCESSOR</span>
+        <h1>Signal Mixer</h1>
+      </header>
+      <div class="glitchstage">
+        <svg viewBox="0 0 480 165" role="img" aria-label="RGBのずれを比較する文字見本">
+          <g
+            text-anchor="middle"
+            font-family="Arial,sans-serif"
+            font-weight="900"
+            font-size="72"
+            letter-spacing="-5"
+          >
+            <text id="red" x="240" y="108" fill="#fd447f">SIGNAL</text>
+            <text id="cyan" x="240" y="108" fill="#55e4db">SIGNAL</text>
+            <text id="baseWord" x="240" y="108" fill="#eee9e8">SIGNAL</text>
+          </g>
+          <g id="tears"></g>
+        </svg>
+      </div>
+      <div class="row">
+        <label>文字 <input id="word" value="SIGNAL" maxlength="8" size="8" /></label
+        ><label class="range"
+          >色ずれ
+          <input
+            type="range"
+            aria-label="色ずれ"
+            id="offset"
+            min="0"
+            max="22"
+            step="1"
+            value="5" /></label
+        ><label class="range"
+          >走査線
+          <input
+            type="range"
+            aria-label="走査線"
+            id="tear"
+            min="0"
+            max="14"
+            step="1"
+            value="3" /></label
+        ><button id="clean">補正する</button>
+      </div>
+      <section class="presets" data-for="#offset,#tear">
+        <strong>FX BANK</strong>
+        <div>
+          <button type="button" data-set="12,0">Chromatic</button
+          ><button type="button" data-set="2,10">Tracking</button
+          ><button type="button" data-set="19,13">Dropout</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Neighborhood Walks｜散歩マップ</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="layered-map" data-family="surface">
+    <main class="mock">
+      <div class="mx layered-map">
+        <header data-atlas-nav class="scene-mast">
+          <b>Neighborhood Walks</b><small>まち歩き</small>
+        </header>
+        <div class="map">
+          <div class="mapplane">
+            <svg viewBox="0 0 600 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="600" height="300" fill="#dce3cd" />
+              <path
+                d="m0 25 92-20 69 48-61 67-100 9Zm377 155 83-41 140 30v131H393Z"
+                fill="#bad0ac"
+              />
+              <path
+                d="M144-20q138 105 75 179t70 171"
+                fill="none"
+                stroke="#a7cbd0"
+                stroke-width="38"
+              />
+              <g fill="none" stroke="#fbf5df" stroke-width="8">
+                <path
+                  d="m0 157 107-32 96-96 77 28 85-44m-365 207 124-30 94-74 74 48 80-45 222-29M80 300l52-66 100-12 88-76 138 59 142-29M24 0l50 59 86 37 71 86 48 118M350 0l18 91 68 37 31 86 133 53"
+                />
+              </g>
+              <path
+                class="route"
+                d=""
+                fill="none"
+                stroke="#338477"
+                stroke-width="5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-dasharray="7 3"
+              />
+              <circle cx="125" cy="189" r="7" fill="#488c7d" stroke="white" stroke-width="3" />
+            </svg>
+            <h1>水辺を歩く</h1>
+            <button data-stop="0" aria-label="庭園への経路">1</button
+            ><button data-stop="1" aria-label="文庫への経路">2</button
+            ><button data-stop="2" aria-label="小橋への経路">3</button>
+          </div>
+          <div class="legend">
+            <strong></strong>
+            <p></p>
+          </div>
+        </div>
+        <section class="walks">
+          <h2>駅前広場からの散歩道</h2>
+          <div>
+            <button data-walk="0">
+              <b>1</b><span>水辺の庭園<small>川沿いの遊歩道</small></span
+              ><strong>12 分</strong></button
+            ><button data-walk="1">
+              <b>2</b><span>小さな文庫<small>石橋と古い町並み</small></span
+              ><strong>8 分</strong></button
+            ><button data-walk="2">
+              <b>3</b><span>柳の小橋<small>木陰の近道</small></span
+              ><strong>5 分</strong>
+            </button>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

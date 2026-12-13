@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Marking Menu</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="radial-menu" data-family="digital">
+    <main class="mock">
+      <header data-atlas-nav class="scene-mast">
+        <span class="small">DIRECTIONAL TOOL PALETTE</span>
+        <h1>Marking Menu</h1>
+      </header>
+      <div class="palette">
+        <div class="wheel" role="group" aria-label="図形の選択">
+          <button data-shape="丸">●<small>丸</small></button
+          ><button data-shape="三角">▲<small>三角</small></button
+          ><button data-shape="四角">■<small>四角</small></button
+          ><button data-shape="星">★<small>星</small></button>
+          <div class="hub">＋</div>
+        </div>
+        <section>
+          <h2>Stamp strip　<span id="total">0</span></h2>
+          <p>扇形のツールを選んで図形を追加。</p>
+          <output id="stamps" aria-live="polite">スタンプはまだありません。</output
+          ><button id="remove">1つ戻す</button>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

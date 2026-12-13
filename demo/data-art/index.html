@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tidal Studies</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body data-scene="data-art" data-family="digital">
+    <main class="mock">
+      <header data-atlas-nav class="scene-mast">
+        <span class="small">COASTAL OBSERVATORY · 潮汐日誌</span>
+        <h1>Tidal Studies</h1>
+      </header>
+      <div class="row" id="series">
+        <button type="button" data-choice="0">西桟橋</button
+        ><button type="button" data-choice="1">灯台岬</button>
+      </div>
+      <figure class="tidal">
+        <figcaption>24時間の推定潮位（m）</figcaption>
+        <p class="extremes"></p>
+        <div id="chartbars"></div>
+        <footer><span>00:00</span><span>12:00</span><span>23:00</span></footer>
+      </figure>
+      <div class="row">
+        <label class="range"
+          >観測時間
+          <input
+            type="range"
+            aria-label="観測時間"
+            id="sample"
+            min="0"
+            max="23"
+            step="1"
+            value="9" /></label
+        ><strong id="sampleVal"></strong>
+      </div>
+      <section class="presets" data-for="#sample">
+        <strong>観測時刻</strong>
+        <div>
+          <button type="button" data-set="5">夜明け　05:00</button
+          ><button type="button" data-set="12">正午　12:00</button
+          ><button type="button" data-set="17">夕方　17:00</button
+          ><button type="button" data-set="23">夜半　23:00</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
