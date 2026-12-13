@@ -1,0 +1,4 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>デモ — Style Atlas</title><script src="../catalog.js"></script><script>
+const id = new URLSearchParams(location.search).get('style');
+if (Object.values(window.atlasCatalog).flat().some(style => style.id === id)) location.replace('./' + encodeURIComponent(id) + '/');
+</script></head><body><p>デモを開けない場合は、<a href="../">Style Atlas ホーム</a>からデザインを選択してください。</p></body></html>

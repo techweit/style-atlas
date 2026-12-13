@@ -1,0 +1,23 @@
+<atlas-navigation>
+<template shadowrootmode="open">
+<style>{{navCss}}</style>
+<nav aria-label="Style Atlas">
+  <div class="identity">
+    <a class="home" href="../../" aria-label="Style Atlas 一覧へ" title="Style Atlas"><b class="mark" aria-hidden="true"></b><span class="wordmark">Style Atlas</span></a>
+    <strong class="name">{{en}}</strong>
+  </div>
+  <div class="actions">
+    <button type="button" data-info title="デザインの説明" aria-label="デザインの説明" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v.1"/></svg><span>説明</span></button>
+    <button type="button" data-save aria-pressed="false" aria-label="このデザインを保存" title="このデザインを保存"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg><span>保存</span></button>
+    <a href="../../downloads/{{id}}.zip" download="{{id}}.zip" title="デモ一式をダウンロード（ZIP）" aria-label="デモ一式をダウンロード（ZIP）"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span>ダウンロード</span></a>
+  </div>
+</nav>
+<dialog aria-labelledby="about-title">
+  <div class="top"><small>{{cat}}</small><button autofocus class="close" type="button" aria-label="閉じる">×</button></div>
+  <h2 id="about-title">{{en}}</h2><strong>{{ja}}</strong>
+  <p>{{desc}}</p>{{reference}}
+  <label class="theme-control">図鑑のテーマ<select data-theme-select aria-label="表示テーマ"><option value="system">システム</option><option value="light">ライト</option><option value="dark">ダーク</option></select></label>
+  <div class="related"><a href="../{{prevId}}/">‹ {{prevName}}</a><a href="../{{nextId}}/">{{nextName}} ›</a></div>
+</dialog>
+</template>
+</atlas-navigation>
