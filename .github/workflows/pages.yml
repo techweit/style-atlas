@@ -20,10 +20,14 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: '24'
-      - name: Build catalog, demos and downloads
-        run: node scripts/build-examples.cjs
-      - name: Verify static links and ZIP contents
-        run: python3 scripts/check-build.py
+      - name: Enable project-pinned Yarn
+        run: corepack enable
+      - name: Install locked dependencies
+        run: yarn install --immutable
+      - name: Run unit tests
+        run: yarn run test
+      - name: Build and verify the static site and demo ZIPs
+        run: yarn run build
       - uses: actions/upload-pages-artifact@v5
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:

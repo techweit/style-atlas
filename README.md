@@ -102,7 +102,14 @@ yarn run preview
 | `dist/examples/<id>/` | 図鑑用ナビを含まない単体版。必要な共通ファイルを `atlas-ui/` に同梱 |
 | `dist/downloads/<id>.zip` | 単体版と同じファイル一式。展開後に `index.html` を直接開ける |
 
-配布先がドメイン直下でもサブディレクトリでも参照できるよう Vite の `base` は `./` です。既存の GitHub Pages ワークフローは旧ビルド手順を参照しています。公開を再開する際に新しいビルドコマンドへ切り替えてください。
+配布先がドメイン直下でもサブディレクトリでも参照できるよう Vite の `base` は `./` です。
+
+## GitHub Pages
+
+[公開ワークフロー](.github/workflows/pages.yml) は Node.js 24 とプロジェクト指定の Yarn を使い、`yarn install --immutable`、`yarn run test`、`yarn run build` の順に実行します。
+
+- `main` 向けのプルリクエストでは、単体テストとビルド、配布物の検証まで行います。
+- `main` への push または `main` を選んだ手動実行では、検証に成功した `dist/` を GitHub Pages に公開します。
 
 ## テスト
 
